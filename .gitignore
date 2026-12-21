@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Harness Runtime State
+stack.json
+stack.json.tmp
+cache/*.db
+cache/*.db-wal
+cache/*.db-shm
+output/*.md
+!output/.gitkeep
+!cache/.gitkeep
+!sites/.gitkeep
+
+# Secrets & Env
+.env
+.env.local
+*.pem
+*.key
+
+# Generated Frontend Builds
+sites/*/node_modules/
+sites/*/dist/
+sites/*/.next/

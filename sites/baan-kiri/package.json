@@ -1,0 +1,11 @@
+{
+  "name": "baan-kiri",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Vibe Coding landing page scaffold for Baan Kiri (`09-strata` (layout) + `07-nocturne` (palette/type))",
+  "scripts": {
+    "audit": "python -m harness.cli audit-page --path ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

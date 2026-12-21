@@ -1,0 +1,315 @@
+[
+  {
+    "id": "01-void",
+    "name": "VOID",
+    "style": "Cinematic Luxury",
+    "highlight": "3D Product Showcase & Exploded View",
+    "prompt_file": "prompts/awesome_frontend/01-void.md",
+    "palette": ["#080808", "#D4D4D8", "#F5F5F4"],
+    "contrast_pairs": [
+      {"role": "Primary text on obsidian", "fg": "#F5F5F4", "bg": "#080808"},
+      {"role": "Secondary silver on obsidian", "fg": "#D4D4D8", "bg": "#080808"}
+    ],
+    "typography": {
+      "display": "Space Grotesk / Archivo Expanded (oversized uppercase, tight tracking)",
+      "body": "Inter / IBM Plex Sans",
+      "mono": "JetBrains Mono (technical callouts)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Three.js", "React Three Fiber", "Drei", "GSAP ScrollTrigger", "Web Audio API"],
+    "industries": ["luxury", "hardware", "audio", "wearables", "flagship product", "watches", "electronics", "headphones"],
+    "keywords": ["หรูหรา", "สินค้าพรีเมียม", "พรีเมียม", "3d", "หูฟัง", "นาฬิกา", "แกดเจ็ต", "luxury", "obsidian", "cinematic", "product showcase", "headphones", "hardware", "exploded view", "dark luxury"],
+    "sections": [
+      "Hero WebGL Product Film",
+      "Pinned Scroll Storytelling Sequence (Emerge -> Rotate -> Exploded View)",
+      "Technical Annotations & Acoustic Specs",
+      "Driver Zoom & Sound Wave Visualizer",
+      "Interactive Color & Material Configurator",
+      "Minimalist Purchase Bar & Demo Cart"
+    ],
+    "scroll_experience": "Continuous pinned scroll-synchronized 3D camera choreography with smooth scene transitions and pointer-driven directional light.",
+    "avoid_list": ["conventional feature cards", "colorful gradients", "generic SaaS layouts", "excessive glassmorphism"],
+    "skills": ["landing-page-architect", "cinematic-ui-ux", "design-taste-frontend", "design-token-contrast", "copywriting", "page-cro"]
+  },
+  {
+    "id": "02-forma",
+    "name": "FORMA",
+    "style": "Swiss Editorial",
+    "highlight": "Experimental Typography & 12-Col Grid",
+    "prompt_file": "prompts/awesome_frontend/02-forma.md",
+    "palette": ["#F3F1EB", "#101010", "#FF3217"],
+    "contrast_pairs": [
+      {"role": "Ink black on warm off-white", "fg": "#101010", "bg": "#F3F1EB"},
+      {"role": "Warm off-white on ink black", "fg": "#F3F1EB", "bg": "#101010"}
+    ],
+    "typography": {
+      "display": "Inter Tight / Helvetica Now Display (oversized grotesk, sharp hierarchy)",
+      "body": "Inter / IBM Plex Sans Thai",
+      "mono": "IBM Plex Mono (grid coordinates & index numbers)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "GSAP ScrollTrigger", "Tailwind CSS"],
+    "industries": ["agency", "creative studio", "design", "magazine", "editorial", "portfolio", "branding", "consulting"],
+    "keywords": ["สตูดิโอ", "เอเจนซี่", "นิตยสาร", "ครีเอทีฟ", "แบรนดิ้ง", "พอร์ตโฟลิโอ", "swiss", "editorial", "typography", "grid", "portfolio", "creative studio", "agency", "manifesto", "magazine"],
+    "sections": [
+      "Asymmetrical Typographic Hero with Interactive Accent Shape",
+      "Typographic Manifesto",
+      "Selected Works Index with Hover Floating Previews",
+      "Expandable Editorial Case Study",
+      "Experimental Typography Playground",
+      "Studio Philosophy, Team & Recognition",
+      "Contact & Commission Inquiry"
+    ],
+    "scroll_experience": "Line-by-line masked typography reveals, visible 12-column grid overlay toggle, and crisp color-inversion section transitions.",
+    "avoid_list": ["rounded startup cards", "soft purple shadows", "generic centered hero templates", "visual clutter"],
+    "skills": ["landing-page-architect", "atelier-ui", "design-taste-frontend", "write-design-md", "tailwind-patterns", "copywriting"]
+  },
+  {
+    "id": "03-orbital",
+    "name": "ORBITAL",
+    "style": "Sci-Fi Interface",
+    "highlight": "Interactive 3D Planet & Telemetry",
+    "prompt_file": "prompts/awesome_frontend/03-orbital.md",
+    "palette": ["#020611", "#53E5FF", "#E6F4FF"],
+    "contrast_pairs": [
+      {"role": "Cool white on deep navy", "fg": "#E6F4FF", "bg": "#020611"},
+      {"role": "Electric cyan on deep navy", "fg": "#53E5FF", "bg": "#020611"}
+    ],
+    "typography": {
+      "display": "Space Grotesk / Syne (precision aerospace display)",
+      "body": "Inter / IBM Plex Sans",
+      "mono": "JetBrains Mono (coordinates, orbital lines, telemetry)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Three.js", "React Three Fiber", "GSAP ScrollTrigger", "Web Audio API"],
+    "industries": ["aerospace", "space", "deep tech", "saas telemetry", "cybersecurity", "devtools", "robotics"],
+    "keywords": ["อวกาศ", "ไซไฟ", "เทคโนโลยีล้ำสมัย", "ความปลอดภัยไซเบอร์", "หุ่นยนต์", "ดาวเทียม", "sci-fi", "space", "orbital", "mission", "telemetry", "cyber", "cybersecurity", "aerospace", "robotics", "futuristic", "planet"],
+    "sections": [
+      "Interactive 3D Planet Hero with Orbital Markers",
+      "Mission Control Telemetry Strip (clearly labeled simulated)",
+      "Planetary Body Switcher & Atmosphere Overlay Controls",
+      "Crosshair Coordinate Story Chapters",
+      "Technical Architecture & Safety Specs",
+      "Mission Access / Waitlist CTA"
+    ],
+    "scroll_experience": "Camera orbits planetary targets with hairline coordinate rulers, crosshair reticles, and accessible zoom/toggle alternatives.",
+    "avoid_list": ["cartoonish neon grids", "generic SaaS stock illustrations", "unreadable glowing text", "unlabeled fake metrics"],
+    "skills": ["landing-page-architect", "cinematic-ui-ux", "design-token-contrast", "accesslint-audit", "seo-audit", "pagespeed-enhancer"]
+  },
+  {
+    "id": "04-brut",
+    "name": "BRUT.",
+    "style": "Neo-Brutalism",
+    "highlight": "Physics Interaction & Anti-Design",
+    "prompt_file": "prompts/awesome_frontend/04-brut.md",
+    "palette": ["#EFFF00", "#000000", "#FF38A4", "#F7F5EE", "#153BFF"],
+    "contrast_pairs": [
+      {"role": "Pure black on acid yellow", "fg": "#000000", "bg": "#EFFF00"},
+      {"role": "Pure black on paper white", "fg": "#000000", "bg": "#F7F5EE"},
+      {"role": "Paper white on electric blue", "fg": "#F7F5EE", "bg": "#153BFF"}
+    ],
+    "typography": {
+      "display": "Anton / Oswald / Archivo Black (ultra-bold condensed)",
+      "body": "Space Grotesk / Noto Sans Thai (crisp high-contrast)",
+      "mono": "IBM Plex Mono (price tags & drop metadata)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Matter.js", "GSAP"],
+    "industries": ["streetwear", "fashion", "youth brand", "indie drop", "merch", "creative campaign", "music label"],
+    "keywords": ["สตรีทแวร์", "แฟชั่น", "แสบ", "จัดจ้าน", "วัยรุ่น", "เสื้อผ้า", "ดรอป", "brutalist", "neo-brutalism", "streetwear", "punk", "bold", "drop", "stickers", "physics", "anti-design", "merch"],
+    "sections": [
+      "Physics Playground Hero with Stickers & Product Cutouts",
+      "Fast-Moving Announcement Ticker Strip",
+      "Latest Collection Grid (Hard Offset Shadows)",
+      "Interactive Outfit Builder",
+      "Full-Screen Editorial Lookbook",
+      "Limited Drop Countdown & Shopping Bag"
+    ],
+    "scroll_experience": "Tactile physics-reactive hero elements paired with thick black borders, crisp offset shadows, and zero-lag snap interactions (respecting prefers-reduced-motion).",
+    "avoid_list": ["muted corporate pastels", "soft blurred glass cards", "timid minimalist padding", "unusable chaotic navigation"],
+    "skills": ["landing-page-architect", "gpt-taste", "design-taste-frontend", "design-token-contrast", "copywriting", "page-cro"]
+  },
+  {
+    "id": "05-aether",
+    "name": "AETHER",
+    "style": "Organic Minimalism",
+    "highlight": "Fluid WebGL & Botanical Calm",
+    "prompt_file": "prompts/awesome_frontend/05-aether.md",
+    "palette": ["#F6F3EA", "#A6B69B", "#203A2D", "#D9C9B3", "#BB826A"],
+    "contrast_pairs": [
+      {"role": "Deep forest on warm ivory", "fg": "#203A2D", "bg": "#F6F3EA"},
+      {"role": "Warm ivory on deep forest", "fg": "#F6F3EA", "bg": "#203A2D"}
+    ],
+    "typography": {
+      "display": "Cormorant Garamond / Instrument Serif (high-contrast editorial serif)",
+      "body": "Plus Jakarta Sans / Noto Sans Thai",
+      "mono": "IBM Plex Mono (botanical origin & batch labels)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "WebGL", "GSAP ScrollTrigger", "Web Audio API"],
+    "industries": ["skincare", "beauty", "wellness", "spa", "organic food", "tea", "sustainable brand", "botanical"],
+    "keywords": ["สกินแคร์", "เครื่องสำอาง", "ธรรมชาติ", "สุขภาพ", "สปา", "ออร์แกนิก", "ชา", "สมุนไพร", "skincare", "botanical", "organic", "wellness", "spa", "beauty", "serene", "fluid", "calm", "sustainable"],
+    "sections": [
+      "Serene Full-Screen Hero with Ripple Interaction",
+      "Botanical Ingredients Scroll Reveal",
+      "Macro Texture & Ritual Horizontal Sequence",
+      "Interactive Ingredient Explorer",
+      "Minimalist Product Collection",
+      "Brand Transparency & Origin Care CTA"
+    ],
+    "scroll_experience": "Calm liquid SVG mask reveals, organic breathing room, and tactile texture previews without aggressive bounce effects.",
+    "avoid_list": ["neon dark themes", "hard tech borders", "aggressive flashing popups", "unsubstantiated medical claims"],
+    "skills": ["landing-page-architect", "atelier-ui", "cinematic-ui-ux", "design-token-contrast", "copywriting", "seo-audit"]
+  },
+  {
+    "id": "06-velocity",
+    "name": "VELOCITY X1",
+    "style": "Motorsport & Automotive",
+    "highlight": "Scroll Storytelling & Configurator",
+    "prompt_file": "prompts/awesome_frontend/06-velocity.md",
+    "palette": ["#0A0A0A", "#FF4D00", "#292929", "#F4F4F0"],
+    "contrast_pairs": [
+      {"role": "Warm white on carbon black", "fg": "#F4F4F0", "bg": "#0A0A0A"},
+      {"role": "Carbon black on warm white", "fg": "#0A0A0A", "bg": "#F4F4F0"}
+    ],
+    "typography": {
+      "display": "Barlow Condensed / Druk Wide style (ultra-condensed racing display)",
+      "body": "Inter / IBM Plex Sans",
+      "mono": "JetBrains Mono (lap times, torque & aero metrics)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Three.js", "GSAP ScrollTrigger", "Web Audio API"],
+    "industries": ["automotive", "ev", "motorsport", "sports gear", "fitness tech", "performance hardware"],
+    "keywords": ["รถยนต์", "รถไฟฟ้า", "ไฮเปอร์คาร์", "ความเร็ว", "กีฬา", "มอเตอร์สปอร์ต", "hypercar", "ev", "automotive", "motorsport", "speed", "racing", "configurator", "performance", "sports", "electric vehicle"],
+    "sections": [
+      "Sequential Studio Lighting Hero Reveal",
+      "Scroll-Driven Racing Tunnel & Airflow Sequence",
+      "Interactive Exterior/Wheel/Interior Configurator",
+      "Oversized Animated Performance Specs (clearly labeled)",
+      "Engineering Breakdown & Safety Systems",
+      "Private Allocation / Test Drive Reservation"
+    ],
+    "scroll_experience": "High-momentum diagonal wipes, sequential lighting reveal, and animated airflow path lines anchored to scroll progress.",
+    "avoid_list": ["slow whimsical animations", "cluttered car-dealership tables", "generic white SaaS cards", "low-contrast orange body text"],
+    "skills": ["landing-page-architect", "cinematic-ui-ux", "gpt-taste", "design-token-contrast", "pagespeed-enhancer", "page-cro"]
+  },
+  {
+    "id": "07-nocturne",
+    "name": "NOCTURNE",
+    "style": "Japanese Minimalism (Ma / Wabi-Sabi)",
+    "highlight": "Cinematic Photography & Time System",
+    "prompt_file": "prompts/awesome_frontend/07-nocturne.md",
+    "palette": ["#F2EEE5", "#252421", "#A58B61", "#53634D"],
+    "contrast_pairs": [
+      {"role": "Charcoal on rice paper", "fg": "#252421", "bg": "#F2EEE5"},
+      {"role": "Rice paper on charcoal", "fg": "#F2EEE5", "bg": "#252421"}
+    ],
+    "typography": {
+      "display": "Shippori Mincho / Noto Serif (restrained serif elegance)",
+      "body": "Noto Sans / Noto Sans Thai (quiet, airy reading rhythm)",
+      "mono": "IBM Plex Mono (dates, coordinates, room sizes)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "GSAP", "Web Audio API"],
+    "industries": ["hospitality", "hotel", "resort", "ryokan", "fine dining", "restaurant", "cafe", "travel", "artisan"],
+    "keywords": ["โรงแรม", "รีสอร์ท", "ที่พัก", "ญี่ปุ่น", "คาเฟ่", "ร้านอาหาร", "มินิมอล", "เงียบสงบ", "hospitality", "ryokan", "wabi-sabi", "hotel", "resort", "restaurant", "cafe", "quiet luxury", "zen", "ma", "travel", "fine dining"],
+    "sections": [
+      "Full-Viewport Contemplative Hero & Time-of-Day Switcher",
+      "Poetic Introduction (Ma Negative Space)",
+      "Architectural Suites & Hot Springs Gallery",
+      "Seasonal Cuisine & Tea Ceremony Story",
+      "Interactive Seasonal Availability Calendar",
+      "Minimalist Direct Reservation Drawer"
+    ],
+    "scroll_experience": "Slow shoji-inspired sliding panel transitions, vertical/horizontal editorial rhythm, and Dawn/Afternoon/Sunset/Night palette states.",
+    "avoid_list": ["pushy countdown timers", "noisy popups", "oversaturated colors", "cramped hotel booking widgets"],
+    "skills": ["landing-page-architect", "atelier-ui", "design-taste-frontend", "design-token-contrast", "copywriting", "seo-audit"]
+  },
+  {
+    "id": "08-frequency",
+    "name": "FREQUENCY",
+    "style": "Experimental Audio",
+    "highlight": "Audio-Reactive WebGL & Festival",
+    "prompt_file": "prompts/awesome_frontend/08-frequency.md",
+    "palette": ["#030303", "#8B00FF", "#C5FF00", "#3428FF", "#FFFFFF"],
+    "contrast_pairs": [
+      {"role": "White on pitch black", "fg": "#FFFFFF", "bg": "#030303"},
+      {"role": "Acid lime on pitch black", "fg": "#C5FF00", "bg": "#030303"}
+    ],
+    "typography": {
+      "display": "Syne / Unbounded (kinetic rave poster typography)",
+      "body": "Space Grotesk / Noto Sans Thai",
+      "mono": "JetBrains Mono (BPM, stage time, frequency Hz)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Three.js", "Custom GLSL", "Web Audio API"],
+    "industries": ["music festival", "concert", "event", "entertainment", "gaming", "nightlife", "digital art", "web3 event"],
+    "keywords": ["คอนเสิร์ต", "เฟสติวัล", "เทศกาล", "ดนตรี", "อีเวนต์", "เกม", "ศิลปะดิจิทัล", "festival", "music", "audio", "rave", "event", "neon", "concert", "gaming", "shader", "club", "lineup"],
+    "sections": [
+      "Audio-Reactive WebGL Sculpture Hero (Opt-In Sound Toggle)",
+      "Kinetic Festival Manifesto",
+      "Interactive Artist Lineup & Stage Selector",
+      "Live Frequency Spectrum Strip (Procedural Fallback)",
+      "Digital Art Installations & Schedule Matrix",
+      "Ticket Tier Selection & Venue Guide"
+    ],
+    "scroll_experience": "Living audiovisual artwork with vertex displacement driven by opt-in Web Audio API analysis and instant prefers-reduced-motion static fallback.",
+    "avoid_list": ["autoplaying loud audio without user gesture", "unreadable purple-on-black text", "photosensitive rapid strobing"],
+    "skills": ["landing-page-architect", "cinematic-ui-ux", "accesslint-audit", "design-token-contrast", "pagespeed-enhancer", "page-cro"]
+  },
+  {
+    "id": "09-strata",
+    "name": "STRATA",
+    "style": "Architectural Editorial",
+    "highlight": "Horizontal Gallery & Floor Plans",
+    "prompt_file": "prompts/awesome_frontend/09-strata.md",
+    "palette": ["#D6D3CD", "#F8F7F3", "#242424", "#A35236"],
+    "contrast_pairs": [
+      {"role": "Graphite on gallery white", "fg": "#242424", "bg": "#F8F7F3"},
+      {"role": "Graphite on concrete gray", "fg": "#242424", "bg": "#D6D3CD"}
+    ],
+    "typography": {
+      "display": "Plus Jakarta Sans / Space Grotesk (monograph architectural display)",
+      "body": "Inter / IBM Plex Sans Thai",
+      "mono": "IBM Plex Mono (scale ruler, square meters, blueprint refs)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "GSAP ScrollTrigger", "ScrollToPlugin"],
+    "industries": ["architecture", "real estate", "interior design", "condo", "museum", "gallery", "furniture", "construction"],
+    "keywords": ["สถาปัตยกรรม", "สถาปนิก", "อสังหา", "อสังหาริมทรัพย์", "คอนโด", "บ้าน", "ตกแต่งภายใน", "แกลเลอรี", "พิพิธภัณฑ์", "เฟอร์นิเจอร์", "architecture", "real estate", "interior", "gallery", "horizontal", "monograph", "floor plan", "condo", "museum", "furniture"],
+    "sections": [
+      "Full-Screen Architectural Hero with Scale Ruler",
+      "Horizontal Exhibition Gallery Scroll (Vertical-to-Horizontal)",
+      "Interactive Project Monograph & Photo/Blueprint Toggle",
+      "Interactive SVG Floor Plan Explorer",
+      "Material Library Close-Ups",
+      "Private Viewing / Studio Inquiry"
+    ],
+    "scroll_experience": "Museum-grade horizontal gallery progression with persistent miniature navigation map and keyboard-accessible vertical fallback.",
+    "avoid_list": ["rounded glossy real-estate portals", "cluttered badge spam", "heavy drop shadows", "trapped scroll hijacking on mobile"],
+    "skills": ["landing-page-architect", "atelier-ui", "cinematic-ui-ux", "tailwind-patterns", "seo-audit", "accesslint-audit"]
+  },
+  {
+    "id": "10-synapse",
+    "name": "SYNAPSE",
+    "style": "Generative Scientific",
+    "highlight": "GPU Particles & D3 Research Graph",
+    "prompt_file": "prompts/awesome_frontend/10-synapse.md",
+    "palette": ["#F7F8FA", "#101114", "#004CFF", "#DDE1E8"],
+    "contrast_pairs": [
+      {"role": "Ink black on paper white", "fg": "#101114", "bg": "#F7F8FA"},
+      {"role": "Scientific blue on paper white", "fg": "#004CFF", "bg": "#F7F8FA"},
+      {"role": "Paper white on ink black", "fg": "#F7F8FA", "bg": "#101114"}
+    ],
+    "typography": {
+      "display": "Inter Tight / Space Grotesk (Swiss scientific precision)",
+      "body": "Inter / Noto Sans Thai",
+      "mono": "JetBrains Mono (equations, paper IDs, graph labels)"
+    },
+    "stack": ["React", "TypeScript", "Vite", "Three.js", "Custom GLSL", "D3.js", "GSAP ScrollTrigger"],
+    "industries": ["ai", "machine learning", "saas", "fintech", "biotech", "research lab", "data platform", "developer platform", "b2b software"],
+    "keywords": ["เอไอ", "ปัญญาประดิษฐ์", "ซอฟต์แวร์", "วิจัย", "ข้อมูล", "แพลตฟอร์ม", "ฟินเทค", "ดาต้า", "ai", "saas", "b2b", "research", "data", "neural", "scientific", "fintech", "platform", "biotech", "developer", "analytics", "ml"],
+    "sections": [
+      "Clean Light-Mode Generative Particle Hero",
+      "Scroll-Driven Morphing Research Chapters",
+      "Interactive Research Playground (Adaptive Quality)",
+      "D3 Relationship Graph (labeled fictional/verified data)",
+      "Publication & Architecture Explorer",
+      "Team, Open Initiatives & Enterprise CTA"
+    ],
+    "scroll_experience": "GPU-accelerated particle morphing across clean white editorial sections with Swiss grid discipline and interactive parameter controls.",
+    "avoid_list": ["typical dark purple AI startup aesthetic", "stock robot imagery", "gradient blobs", "generic bento grids", "excessive rounded cards"],
+    "skills": ["landing-page-architect", "design-taste-frontend", "write-design-md", "design-token-contrast", "tailwind-patterns", "copywriting", "page-cro", "pagespeed-enhancer"]
+  }
+]

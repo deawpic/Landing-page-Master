@@ -1,0 +1,32 @@
+:root {
+  --color-bg: #F2EEE5;
+  --color-fg: #252421;
+  --color-accent: #A58B61;
+  --color-cta-bg: #F2EEE5;
+  --color-cta-fg: #252421;
+  --color-cta-border: #252421;
+  --palette-1: #F2EEE5;
+  --palette-2: #252421;
+  --palette-3: #A58B61;
+  --palette-4: #53634D;
+
+  /* Typography pairing (replace with licensed webfonts as needed) */
+  --font-display: "Space Grotesk", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --font-body: "Inter", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Spatial rhythm */
+  --space-section: clamp(4rem, 9vw, 8rem);
+  --space-inline: clamp(1.25rem, 5vw, 4rem);
+  --container-max: 76rem;
+}
+
+/* Mandatory motion accessibility guard */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

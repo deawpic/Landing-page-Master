@@ -1,0 +1,18 @@
+[project]
+name = "landing-page-master-harness"
+version = "1.0.0"
+description = "Production Agent Harness for building distinctive, accessible, SEO-ready, anti-slop landing pages."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+landing-page-harness = "harness.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.mypy]
+python_version = "3.11"
+ignore_missing_imports = true
