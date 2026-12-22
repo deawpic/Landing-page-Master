@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WOW BIKE — Precision Folding Bicycle</title>
+    <meta
+      name="description"
+      content="WOW BIKE จักรยานพับได้ระดับพรีเมียม โครงสร้างวิศวกรรมน้ำหนักเบา พับเก็บคล่องตัวในดีไซน์ Luxury Dark"
+    />
+    <meta property="og:title" content="WOW BIKE — Precision Folding Bicycle" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/tokens.css" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand-mark" href="#top" aria-label="WOW BIKE Home">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>WOW BIKE</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#top">Overview</a>
+        <a href="#story">Engineering</a>
+        <a href="#specs">Specs</a>
+        <a href="#configure">Configure</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <button
+          type="button"
+          class="menu-trigger"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          Menu
+        </button>
+        <button type="button" class="bag-trigger" id="bag-toggle" aria-label="Open Pre-order bag">
+          <span>Bag</span>
+          <span id="bag-count">(0)</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a href="#top">Overview</a>
+      <a href="#story">Engineering</a>
+      <a href="#specs">Specs</a>
+      <a href="#configure">Configure</a>
+      <a href="#visit">Test Ride &amp; Inquiry</a>
+    </nav>
+
+    <main id="top">
+      <!-- STEP 1: HERO EXPERIENCE -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero-spotlight" aria-hidden="true"></div>
+        <div class="hero-gridlines" aria-hidden="true"></div>
+
+        <div class="hero-top-meta">
+          <span>SYS 01 · TITANIUM FOLDING CHASSIS</span>
+          <span>CONCEPT SERIES · [DEMO DATA]</span>
+        </div>
+
+        <div class="hero-stage">
+          <h1 id="hero-heading" class="hero-backdrop-title">
+            <span class="title-line">FOLD</span>
+            <span class="title-line title-muted">THE VOID</span>
+          </h1>
+
+          <div class="stage-annotation anno-hinge" aria-hidden="true">
+            CNC HINGE LOCK · 14S
+          </div>
+          <div class="stage-annotation anno-hub" aria-hidden="true">
+            BELT DRIVE · 72T HUB
+          </div>
+
+          <div class="hero-bike-wrap" aria-hidden="true">
+            <div class="hero-bike-tilt" id="hero-bike-tilt">
+              <svg
+                class="hero-bike-svg"
+                viewBox="0 0 920 520"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="wb-frame-grad" x1="180" y1="140" x2="740" y2="390" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="var(--bike-frame-hi)" />
+                    <stop offset="48%" stop-color="var(--bike-frame-mid)" />
+                    <stop offset="100%" stop-color="var(--bike-frame-lo)" />
+                  </linearGradient>
+                  <linearGradient id="wb-rim-grad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#F5F5F4" stop-opacity="0.92" />
+                    <stop offset="50%" stop-color="var(--bike-rim)" stop-opacity="0.62" />
+                    <stop offset="100%" stop-color="#52525B" stop-opacity="0.72" />
+                  </linearGradient>
+                  <linearGradient id="wb-alloy" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#E4E4E7" />
+                    <stop offset="55%" stop-color="#71717A" />
+                    <stop offset="100%" stop-color="#27272A" />
+                  </linearGradient>
+                  <radialGradient id="wb-floor-shadow" cx="50%" cy="50%" r="50%">
+                    <stop offset="0%" stop-color="#000000" stop-opacity="0.88" />
+                    <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+
+                <ellipse cx="460" cy="466" rx="345" ry="20" fill="url(#wb-floor-shadow)" />
+
+                <g>
+                  <circle cx="240" cy="348" r="108" stroke="#18181B" stroke-width="24" />
+                  <circle cx="240" cy="348" r="97" stroke="url(#wb-rim-grad)" stroke-width="6" />
+                  <circle cx="240" cy="348" r="88" stroke="rgba(212,212,216,0.22)" stroke-width="1.5" />
+                  <g stroke="rgba(212,212,216,0.34)" stroke-width="1.2">
+                    <line x1="240" y1="256" x2="240" y2="440" />
+                    <line x1="148" y1="348" x2="332" y2="348" />
+                    <line x1="175" y1="283" x2="305" y2="413" />
+                    <line x1="305" y1="283" x2="175" y2="413" />
+                    <line x1="194" y1="268" x2="286" y2="428" />
+                    <line x1="286" y1="268" x2="194" y2="428" />
+                    <line x1="160" y1="302" x2="320" y2="394" />
+                    <line x1="320" y1="302" x2="160" y2="394" />
+                  </g>
+                  <circle cx="240" cy="348" r="34" stroke="rgba(228,228,231,0.52)" stroke-width="3" stroke-dasharray="10 4" />
+                  <circle cx="240" cy="348" r="16" fill="#18181B" stroke="url(#wb-alloy)" stroke-width="3" />
+                </g>
+
+                <g>
+                  <circle cx="678" cy="348" r="108" stroke="#18181B" stroke-width="24" />
+                  <circle cx="678" cy="348" r="97" stroke="url(#wb-rim-grad)" stroke-width="6" />
+                  <circle cx="678" cy="348" r="88" stroke="rgba(212,212,216,0.22)" stroke-width="1.5" />
+                  <g stroke="rgba(212,212,216,0.34)" stroke-width="1.2">
+                    <line x1="678" y1="256" x2="678" y2="440" />
+                    <line x1="586" y1="348" x2="770" y2="348" />
+                    <line x1="613" y1="283" x2="743" y2="413" />
+                    <line x1="743" y1="283" x2="613" y2="413" />
+                    <line x1="632" y1="268" x2="724" y2="428" />
+                    <line x1="724" y1="268" x2="632" y2="428" />
+                    <line x1="598" y1="302" x2="758" y2="394" />
+                    <line x1="758" y1="302" x2="598" y2="394" />
+                  </g>
+                  <circle cx="678" cy="348" r="34" stroke="rgba(228,228,231,0.52)" stroke-width="3" stroke-dasharray="10 4" />
+                  <circle cx="678" cy="348" r="16" fill="#18181B" stroke="url(#wb-alloy)" stroke-width="3" />
+                </g>
+
+                <path d="M240 348 L434 342 L352 246 Z" stroke="url(#wb-frame-grad)" stroke-width="14" stroke-linejoin="round" />
+                <path d="M240 348 L434 342" stroke="rgba(245,245,244,0.38)" stroke-width="1.2" />
+                <line x1="242" y1="331" x2="434" y2="306" stroke="#71717A" stroke-width="5" />
+                <line x1="242" y1="364" x2="434" y2="378" stroke="#52525B" stroke-width="5" />
+
+                <path
+                  d="M352 246 C408 212, 520 198, 616 206 L608 232 C516 225, 420 238, 368 270 Z"
+                  fill="url(#wb-frame-grad)"
+                  stroke="rgba(245,245,244,0.42)"
+                  stroke-width="1.5"
+                />
+                <path d="M352 246 L434 342" stroke="url(#wb-frame-grad)" stroke-width="22" stroke-linecap="round" />
+                <path d="M352 246 L434 342" stroke="rgba(245,245,244,0.22)" stroke-width="1.2" />
+
+                <rect x="468" y="199" width="38" height="32" rx="4" fill="#18181B" stroke="url(#wb-alloy)" stroke-width="2.5" />
+                <line x1="487" y1="196" x2="487" y2="234" stroke="#F5F5F4" stroke-width="2" />
+                <circle cx="477" cy="215" r="3" fill="#D4D4D8" />
+                <circle cx="497" cy="215" r="3" fill="#D4D4D8" />
+
+                <path d="M604 184 L628 244 L678 348" stroke="url(#wb-frame-grad)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                <path d="M604 184 L628 244 L678 348" stroke="rgba(245,245,244,0.3)" stroke-width="1.2" />
+
+                <path d="M604 184 L574 86 L618 76" stroke="url(#wb-alloy)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="593" y="170" width="22" height="16" rx="2" fill="#18181B" stroke="#E4E4E7" stroke-width="1.8" />
+                <path d="M614 76 L646 72" stroke="#27272A" stroke-width="14" stroke-linecap="round" />
+                <path d="M612 86 L632 94" stroke="#A1A1AA" stroke-width="3" stroke-linecap="round" />
+
+                <line x1="352" y1="246" x2="318" y2="112" stroke="url(#wb-alloy)" stroke-width="11" stroke-linecap="round" />
+                <rect x="342" y="232" width="20" height="10" rx="2" fill="#18181B" stroke="#D4D4D8" stroke-width="1.4" />
+                <path
+                  d="M264 108 C286 98, 342 100, 366 112 C348 118, 294 120, 264 114 Z"
+                  fill="var(--bike-saddle)"
+                  stroke="rgba(245,245,244,0.36)"
+                  stroke-width="1.4"
+                />
+
+                <circle cx="434" cy="342" r="36" fill="#0E0E10" stroke="url(#wb-alloy)" stroke-width="4" />
+                <circle cx="434" cy="342" r="26" stroke="rgba(212,212,216,0.28)" stroke-width="2" stroke-dasharray="6 4" />
+                <line x1="434" y1="342" x2="470" y2="394" stroke="url(#wb-alloy)" stroke-width="9" stroke-linecap="round" />
+                <rect x="456" y="388" width="32" height="10" rx="3" fill="#27272A" stroke="#D4D4D8" stroke-width="1.2" />
+                <circle cx="434" cy="342" r="9" fill="#18181B" stroke="#F5F5F4" stroke-width="2" />
+
+                <line x1="240" y1="478" x2="678" y2="478" stroke="rgba(212,212,216,0.22)" stroke-width="1" />
+                <line x1="240" y1="472" x2="240" y2="484" stroke="rgba(212,212,216,0.38)" stroke-width="1" />
+                <line x1="678" y1="472" x2="678" y2="484" stroke="rgba(212,212,216,0.38)" stroke-width="1" />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-bottom">
+          <div class="hero-copy">
+            <p class="hero-eyebrow">Precision Folding Bicycle · 01-VOID</p>
+            <p class="hero-lead">
+              จักรยานพับได้ระดับอุตสาหกรรมที่ออกแบบให้เงียบ คม และพับเก็บได้ในจังหวะเดียว สำหรับชีวิตเมืองที่ไม่ต้องการส่วนเกิน
+            </p>
+          </div>
+          <a class="btn-primary" href="#configure">
+            <span>Pre-order</span>
+          </a>
+          <a class="scroll-cue" href="#story" aria-label="Scroll to engineering section">
+            <span>Scroll</span>
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M8 3v10M4 9l4 4 4-4" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- STEP 2: EXPLODED VIEW STORYTELLING -->
+      <section id="story" class="story-section" aria-labelledby="story-heading">
+        <div class="section-wrap">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Mechanical Sequence</p>
+              <h2 id="story-heading" class="section-title">Deconstructed for precision.</h2>
+            </div>
+            <p class="section-intro">
+              สลับโหมดด้านล่างเพื่อดูโครงสร้างชิ้นส่วนทั้งสามสถานะ ตั้งแต่ประกอบพร้อมปั่น แยกชิ้นวิศวกรรม (Exploded View) จนถึงพับเก็บขนาดกะทัดรัด
+            </p>
+          </div>
+
+          <div class="story-controls" role="group" aria-label="Bicycle mechanical state">
+            <button type="button" class="btn-ghost" data-bike-state="assembled" aria-pressed="false">
+              Assembled
+            </button>
+            <button type="button" class="btn-ghost" data-bike-state="exploded" aria-pressed="true">
+              Exploded View
+            </button>
+            <button type="button" class="btn-ghost" data-bike-state="folded" aria-pressed="false">
+              Folded State
+            </button>
+          </div>
+
+          <div class="story-layout">
+            <div class="exploded-stage" id="exploded-stage" data-state="exploded">
+              <svg
+                class="exploded-svg"
+                viewBox="0 0 920 520"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-label="WOW BIKE mechanical exploded diagram"
+              >
+                <g class="exp-part" id="exp-rear-wheel">
+                  <circle cx="240" cy="348" r="102" stroke="#18181B" stroke-width="22" />
+                  <circle cx="240" cy="348" r="92" stroke="url(#wb-rim-grad)" stroke-width="5" />
+                  <circle cx="240" cy="348" r="32" stroke="rgba(228,228,231,0.55)" stroke-width="2.5" stroke-dasharray="9 4" />
+                  <circle cx="240" cy="348" r="14" fill="#18181B" stroke="url(#wb-alloy)" stroke-width="2.5" />
+                </g>
+
+                <g class="exp-part" id="exp-front-wheel">
+                  <circle cx="678" cy="348" r="102" stroke="#18181B" stroke-width="22" />
+                  <circle cx="678" cy="348" r="92" stroke="url(#wb-rim-grad)" stroke-width="5" />
+                  <circle cx="678" cy="348" r="32" stroke="rgba(228,228,231,0.55)" stroke-width="2.5" stroke-dasharray="9 4" />
+                  <circle cx="678" cy="348" r="14" fill="#18181B" stroke="url(#wb-alloy)" stroke-width="2.5" />
+                </g>
+
+                <g class="exp-part" id="exp-frame">
+                  <path d="M240 348 L434 342 L352 246 Z" stroke="url(#wb-frame-grad)" stroke-width="13" stroke-linejoin="round" />
+                  <path
+                    d="M352 246 C408 212, 520 198, 616 206 L608 232 C516 225, 420 238, 368 270 Z"
+                    fill="url(#wb-frame-grad)"
+                    stroke="rgba(245,245,244,0.42)"
+                    stroke-width="1.5"
+                  />
+                  <path d="M352 246 L434 342" stroke="url(#wb-frame-grad)" stroke-width="20" stroke-linecap="round" />
+                  <path d="M604 184 L628 244 L678 348" stroke="url(#wb-frame-grad)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+                </g>
+
+                <g class="exp-part" id="exp-hinge">
+                  <rect x="464" y="196" width="46" height="36" rx="4" fill="#18181B" stroke="#F5F5F4" stroke-width="2.2" />
+                  <line x1="487" y1="190" x2="487" y2="238" stroke="#F5F5F4" stroke-width="2" />
+                  <circle cx="476" cy="214" r="3" fill="#D4D4D8" />
+                  <circle cx="498" cy="214" r="3" fill="#D4D4D8" />
+                </g>
+
+                <g class="exp-part" id="exp-stem">
+                  <path d="M604 184 L574 86 L618 76" stroke="url(#wb-alloy)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M614 76 L646 72" stroke="#27272A" stroke-width="13" stroke-linecap="round" />
+                </g>
+
+                <g class="exp-part" id="exp-seatpost">
+                  <line x1="352" y1="246" x2="318" y2="112" stroke="url(#wb-alloy)" stroke-width="11" stroke-linecap="round" />
+                  <path
+                    d="M264 108 C286 98, 342 100, 366 112 C348 118, 294 120, 264 114 Z"
+                    fill="var(--bike-saddle)"
+                    stroke="rgba(245,245,244,0.38)"
+                    stroke-width="1.4"
+                  />
+                </g>
+
+                <g class="exp-part" id="exp-drivetrain">
+                  <line x1="242" y1="331" x2="434" y2="306" stroke="#71717A" stroke-width="4" />
+                  <line x1="242" y1="364" x2="434" y2="378" stroke="#52525B" stroke-width="4" />
+                  <circle cx="434" cy="342" r="34" fill="#0E0E10" stroke="url(#wb-alloy)" stroke-width="4" />
+                  <line x1="434" y1="342" x2="470" y2="394" stroke="url(#wb-alloy)" stroke-width="8" stroke-linecap="round" />
+                  <rect x="456" y="388" width="32" height="10" rx="3" fill="#27272A" stroke="#D4D4D8" stroke-width="1.2" />
+                </g>
+              </svg>
+
+              <div class="exploded-status">
+                <span>Active State: <strong id="state-label">Exploded View</strong></span>
+                <span>Schematic Scale · [Demo Data]</span>
+              </div>
+            </div>
+
+            <div class="story-notes">
+              <article class="story-note">
+                <span class="story-note-num">01 / CHASSIS &amp; HINGE</span>
+                <h3>บานพับ CNC ล็อกแน่นสองจังหวะ</h3>
+                <p>ออกแบบแกนล็อกกลางให้พับได้โดยไม่ขบเฟรม ลดการสึกหรอและรักษาความแข็งแรงของตัวถังเมื่อกางขี่เต็มระยะ</p>
+              </article>
+              <article class="story-note">
+                <span class="story-note-num">02 / DRIVETRAIN</span>
+                <h3>สายพานคาร์บอน ไร้คราบน้ำมัน</h3>
+                <p>เปลี่ยนจากโซ่โลหะเป็นสายพานคาร์บอนเพื่อความเงียบ สะอาด และไม่ต้องคอยหยอดน้ำมันเวลาพกขึ้นรถไฟฟ้าหรือเก็บท้ายรถ</p>
+              </article>
+              <article class="story-note">
+                <span class="story-note-num">03 / ACOUSTIC HUB</span>
+                <h3>ดุมล้อ 72 คลิก จังหวะเสียงคม</h3>
+                <p>เสียงฟรีฮับที่จูนมาให้แน่นและชัดเจนพอให้คนรอบข้างรับรู้โดยไม่แสบหู นัดหมายรอบทดลองฟังและทดลองปั่นจริงได้ด้านล่าง</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: SPECS & ASYMMETRIC SHOWCASE -->
+      <section id="specs" class="section-wrap" aria-labelledby="specs-heading">
+        <div class="specs-grid">
+          <div>
+            <p class="eyebrow">Technical Ledger · [Demo Data]</p>
+            <h2 id="specs-heading" class="specs-statement">Built to fold away in fourteen seconds.</h2>
+            <p class="specs-note">
+              ตัวเลขสเปกด้านล่างเป็นข้อมูลต้นแบบตัวอย่าง [Demo Data] สำหรับหน้าโชว์เคส ก่อนการเปิดสเปกผลิตจริง
+            </p>
+          </div>
+
+          <table class="spec-ledger" aria-label="WOW BIKE prototype specifications">
+            <tbody>
+              <tr>
+                <th scope="row">Frame Material</th>
+                <td>Hydro-formed 6061-T6 Alloy [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Target Weight</th>
+                <td>~9.8 kg [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Fold Time</th>
+                <td>14 sec (3-point latch) [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Folded Dimensions</th>
+                <td>64 × 38 × 62 cm [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Drivetrain</th>
+                <td>Single-speed Carbon Belt [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Rear Hub</th>
+                <td>72T Acoustic Freehub [Demo Data]</td>
+              </tr>
+              <tr>
+                <th scope="row">Braking</th>
+                <td>Mechanical Flat-Mount Disc [Demo Data]</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="showcase-band">
+          <article class="showcase-panel">
+            <div>
+              <p class="eyebrow">Acoustic Profile · Interactive Demo</p>
+              <h3>จำลองคลื่นเสียงฟรีฮับ 72T</h3>
+              <p>ทดลองกดดูจังหวะคลื่นเสียงฟรีฮับขณะล้อหมุนฟรี (ตัวอย่างภาพกราฟิกแสดงจังหวะคลื่นเสียง ไม่ใช่ไฟล์เสียงบันทึกจริง)</p>
+            </div>
+            <canvas
+              id="acoustic-canvas"
+              class="acoustic-canvas"
+              width="680"
+              height="150"
+              aria-label="Animated acoustic soundwave visualization"
+            ></canvas>
+            <div>
+              <button type="button" class="btn-ghost" id="wave-toggle" aria-pressed="true">
+                Pause Wave
+              </button>
+            </div>
+          </article>
+
+          <article class="showcase-panel">
+            <div>
+              <p class="eyebrow">Hinge Geometry</p>
+              <h3>กลไกล็อกแกนคู่แนบสนิท</h3>
+              <p>ตัดความเทอะทะของตัวล็อกแบบเดิมด้วยวงแหวนแรงตึงศูนย์กลางที่รับแรงกดได้รอบทิศทาง</p>
+            </div>
+            <svg class="hinge-schematic" viewBox="0 0 240 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="120" cy="80" r="64" stroke="rgba(212,212,216,0.2)" stroke-width="1" stroke-dasharray="4 4" />
+              <circle cx="120" cy="80" r="46" stroke="rgba(245,245,244,0.45)" stroke-width="1.5" />
+              <circle cx="120" cy="80" r="24" stroke="#F5F5F4" stroke-width="2" />
+              <line x1="20" y1="80" x2="220" y2="80" stroke="rgba(212,212,216,0.3)" stroke-width="1" />
+              <line x1="120" y1="10" x2="120" y2="150" stroke="rgba(212,212,216,0.3)" stroke-width="1" />
+              <circle cx="120" cy="80" r="5" fill="#F5F5F4" />
+            </svg>
+          </article>
+        </div>
+      </section>
+
+      <!-- STEP 4: CONFIGURATOR & DEMO PURCHASE -->
+      <section id="configure" class="config-section" aria-labelledby="configure-heading">
+        <div class="section-wrap">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Finish Configurator · [Demo Data]</p>
+              <h2 id="configure-heading" class="section-title">Select your finish.</h2>
+            </div>
+            <p class="section-intro">
+              เลือกโทนสีตัวถังและทดสอบเพิ่มลงกระเป๋า Pre-order (ระบบตะกร้าตัวอย่าง ยังไม่มีการตัดชำระเงินจริง)
+            </p>
+          </div>
+
+          <div class="config-layout">
+            <div class="config-preview">
+              <svg
+                class="hero-bike-svg"
+                viewBox="0 0 920 520"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-label="Live color finish preview of WOW BIKE"
+              >
+                <ellipse cx="460" cy="466" rx="330" ry="18" fill="rgba(0,0,0,0.7)" />
+                <circle cx="240" cy="348" r="106" stroke="#18181B" stroke-width="24" />
+                <circle cx="240" cy="348" r="95" stroke="var(--bike-rim)" stroke-width="5" />
+                <circle cx="678" cy="348" r="106" stroke="#18181B" stroke-width="24" />
+                <circle cx="678" cy="348" r="95" stroke="var(--bike-rim)" stroke-width="5" />
+                <path d="M240 348 L434 342 L352 246 Z" stroke="var(--bike-frame-hi)" stroke-width="14" stroke-linejoin="round" />
+                <path
+                  d="M352 246 C408 212, 520 198, 616 206 L608 232 C516 225, 420 238, 368 270 Z"
+                  fill="var(--bike-frame-hi)"
+                  stroke="rgba(245,245,244,0.4)"
+                  stroke-width="1.5"
+                />
+                <path d="M352 246 L434 342" stroke="var(--bike-frame-mid)" stroke-width="22" stroke-linecap="round" />
+                <path d="M604 184 L628 244 L678 348" stroke="var(--bike-frame-hi)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" />
+                <rect x="468" y="199" width="38" height="32" rx="4" fill="#18181B" stroke="#E4E4E7" stroke-width="2" />
+                <path d="M604 184 L574 86 L618 76" stroke="var(--bike-rim)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+                <line x1="352" y1="246" x2="318" y2="112" stroke="var(--bike-rim)" stroke-width="10" stroke-linecap="round" />
+                <path
+                  d="M264 108 C286 98, 342 100, 366 112 C348 118, 294 120, 264 114 Z"
+                  fill="var(--bike-saddle)"
+                  stroke="rgba(245,245,244,0.36)"
+                  stroke-width="1.4"
+                />
+                <circle cx="434" cy="342" r="34" fill="#0E0E10" stroke="var(--bike-rim)" stroke-width="4" />
+              </svg>
+            </div>
+
+            <div class="config-panel">
+              <div class="swatch-group" role="group" aria-label="Frame finish options">
+                <button
+                  type="button"
+                  class="swatch-btn"
+                  data-finish="obsidian"
+                  aria-pressed="true"
+                >
+                  <span class="swatch-label">
+                    <span class="swatch-chip" style="background: #1a1a1e;"></span>
+                    <span>Obsidian Matte</span>
+                  </span>
+                  <span class="swatch-code">#1A1A1E</span>
+                </button>
+                <button
+                  type="button"
+                  class="swatch-btn"
+                  data-finish="titanium"
+                  aria-pressed="false"
+                >
+                  <span class="swatch-label">
+                    <span class="swatch-chip" style="background: #8a8f98;"></span>
+                    <span>Raw Titanium</span>
+                  </span>
+                  <span class="swatch-code">#8A8F98</span>
+                </button>
+                <button
+                  type="button"
+                  class="swatch-btn"
+                  data-finish="bronze"
+                  aria-pressed="false"
+                >
+                  <span class="swatch-label">
+                    <span class="swatch-chip" style="background: #5a4c42;"></span>
+                    <span>Graphite Bronze</span>
+                  </span>
+                  <span class="swatch-code">#5A4C42</span>
+                </button>
+              </div>
+
+              <div class="price-block">
+                <div>
+                  <span class="price-amount" id="config-price">฿29,900</span>
+                  <div class="price-meta" id="config-finish-name">Obsidian Matte · [Demo Data]</div>
+                </div>
+                <span class="price-meta">Demo Pre-order</span>
+              </div>
+
+              <button type="button" class="btn-primary" id="add-to-bag">
+                Add to Bag — Pre-order
+              </button>
+              <a class="btn-ghost" href="#visit">
+                จองรอบทดลองฟัง / ทดลองปั่น
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BOOKING & CONTACT -->
+      <section id="visit" class="section-wrap" aria-labelledby="visit-heading">
+        <div class="visit-layout">
+          <div>
+            <p class="eyebrow">Private Session &amp; Inquiry</p>
+            <h2 id="visit-heading" class="section-title">จองรอบทดลองฟัง หรือติดต่อสอบถาม</h2>
+            <p class="section-intro">
+              สัมผัสน้ำหนักจริง ทดลองพับเฟรม ลองฟังเสียงฟรีฮับ 72T หรือส่งคำถามเกี่ยวกับขนาดและอุปกรณ์เสริมผ่านแบบฟอร์มนี้ (ระบบบันทึกตัวอย่างในเบราว์เซอร์เท่านั้น)
+            </p>
+          </div>
+
+          <form class="inquiry-form" id="inquiry-form" novalidate>
+            <div class="form-field">
+              <label for="inq-name">ชื่อ-นามสกุล</label>
+              <input id="inq-name" name="name" type="text" required placeholder="ระบุชื่อของคุณ" />
+            </div>
+            <div class="form-field">
+              <label for="inq-contact">ช่องทางติดต่อกลับ</label>
+              <input id="inq-contact" name="contact" type="text" required placeholder="อีเมล หรือ Line ID" />
+            </div>
+            <div class="form-field full">
+              <label for="inq-topic">หัวข้อที่สนใจ</label>
+              <select id="inq-topic" name="topic">
+                <option value="listening-ride">จองรอบทดลองฟัง / ทดลองปั่น</option>
+                <option value="preorder">สอบถามรอบจัดส่ง Pre-order</option>
+                <option value="general">ติดต่อสอบถามทั่วไป</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="inq-message">รายละเอียดเพิ่มเติม</label>
+              <textarea id="inq-message" name="message" placeholder="ระบุช่วงเวลาที่สะดวก หรือคำถามที่ต้องการทราบ"></textarea>
+            </div>
+            <div class="form-field full">
+              <button type="submit" class="btn-primary">ส่งคำขอติดต่อ</button>
+            </div>
+            <p class="form-feedback" id="form-feedback" role="status" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>WOW BIKE · 01-VOID</span>
+      <span>Prototype showcase — all prices, specs &amp; cart are [Demo Data]</span>
+    </footer>
+
+    <!-- SLIDE-OVER DEMO BAG DRAWER -->
+    <div class="drawer-backdrop" id="drawer-backdrop" hidden>
+      <aside class="bag-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div>
+          <div class="drawer-head">
+            <h2 id="drawer-title">Pre-order Bag</h2>
+            <button type="button" class="btn-ghost" id="drawer-close" aria-label="Close bag">
+              Close
+            </button>
+          </div>
+          <div class="drawer-body" id="bag-items">
+            <p class="bag-empty">ยังไม่มีรายการในกระเป๋า</p>
+          </div>
+        </div>
+        <div class="drawer-footer">
+          <div class="subtotal-row">
+            <span>Subtotal [Demo Data]</span>
+            <span id="bag-subtotal">฿0</span>
+          </div>
+          <button type="button" class="btn-primary" id="demo-checkout">
+            Confirm Demo Pre-order
+          </button>
+          <p class="form-feedback" id="checkout-feedback" role="status" hidden></p>
+        </div>
+      </aside>
+    </div>
+
+    <script src="src/main.js"></script>
+  </body>
+</html>

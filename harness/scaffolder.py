@@ -105,6 +105,7 @@ class LandingPageScaffolder:
         files_to_write: Dict[str, str] = {
             "DESIGN.md": self._build_design_md(
                 brand=resolved_brand,
+                site_slug=site_slug,
                 palette_note=palette_note,
                 primary=primary,
                 palette_arch=palette_arch,
@@ -139,6 +140,7 @@ class LandingPageScaffolder:
                     "version": "0.1.0",
                     "description": f"Vibe Coding landing page scaffold for {resolved_brand} ({palette_note})",
                     "scripts": {
+                        "preview": "python -m http.server 4173",
                         "audit": "python -m harness.cli audit-page --path .",
                     },
                     "dependencies": {},
@@ -178,6 +180,7 @@ class LandingPageScaffolder:
     @staticmethod
     def _build_design_md(
         brand: str,
+        site_slug: str,
         palette_note: str,
         primary: Dict[str, Any],
         palette_arch: Dict[str, Any],
@@ -192,6 +195,7 @@ class LandingPageScaffolder:
         return f"""# DESIGN.md — {brand}
 
 - **Vibe Source:** {palette_note}
+- **Raw Archetype Spec:** `prompts/awesome_frontend/{primary['id']}.md` (read in full before editing layout)
 - **Layout Highlight:** {primary['highlight']}
 - **Scroll Experience:** {primary['scroll_experience']}
 
@@ -218,6 +222,23 @@ class LandingPageScaffolder:
 ## Planned Sections
 
 {sections_list}
+
+## Visual Self-Audit Loop (Browser & Vision)
+
+Static analysis (`python -m harness.cli audit-page --path sites/{site_slug}`) cannot evaluate rendered aesthetics.
+After Step 1 (Hero) and Step 4 (Full Page), launch the local preview server and capture **Desktop (`1440px`)** and **Mobile (`375px`)** screenshots:
+
+```powershell
+python -m http.server 4173 --directory sites/{site_slug}
+```
+
+Inspect screenshots against the **5-Point Visual Inspection Rubric** and the De-Slop Guide in `README.md`:
+
+- [ ] **Grid & Layout Asymmetry:** Matches raw archetype spatial structure (no equal-width SaaS card spam)
+- [ ] **Typography Scale & Hierarchy:** Dramatic `clamp()` display-to-body contrast, tight display tracking, airy Thai/English leading
+- [ ] **Negative Space & Pacing:** Generous margins and breathing room; Hero has ONE primary CTA
+- [ ] **Alignment & Overlap:** Zero text overlap, clipped elements, awkward orphan wraps, or broken aspect ratios
+- [ ] **Mobile (`375px`) Integrity:** Zero horizontal overflow, readable fluid fonts, tappable controls (>= 44px)
 
 ## Strict Anti-Slop Avoid List
 
@@ -283,6 +304,7 @@ body {
   color: var(--color-fg);
   font-family: var(--font-body);
   line-height: 1.65;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 

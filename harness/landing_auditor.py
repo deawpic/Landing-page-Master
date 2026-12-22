@@ -322,8 +322,8 @@ class LandingPageAuditor:
         has_critical_or_high = any(f["severity"] in ("CRITICAL", "HIGH") for f in findings)
 
         checks_not_run = [
-            "Live headless browser rendering & console error check (requires Playwright/Chrome DevTools)",
-            "Runtime Lighthouse / Core Web Vitals (LCP, INP, CLS) measurement",
+            "Mandatory Browser & Vision Visual Self-Audit Loop NOT replaced by static checks: inspect Desktop (1440px) and Mobile (375px) screenshots for grid asymmetry, typography scale, negative space, alignment/overlap, and mobile overflow",
+            "Runtime Lighthouse / Core Web Vitals (LCP, INP, CLS) measurement & console error check (requires live browser)",
             "Live computed CSS contrast inspection across responsive viewports",
         ]
 

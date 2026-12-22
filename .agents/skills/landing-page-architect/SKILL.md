@@ -17,9 +17,11 @@ Flagship domain skill for designing and planning distinctive, conversion-focused
 ```mermaid
 flowchart TD
     S1["<b>1. Safety & Red Flag Gate</b><br/>Scan brief for phishing, secrets, XSS, scams"] --> S2["<b>2. 1-Turn Intake & Persona Tier</b><br/>Detect Tier 1 / Tier 2 / Tier 3 & clarify only material gaps"]
-    S2 --> S3["<b>3. Archetype Routing</b><br/>Match brief to 10 awesome-frontend-prompts archetypes"]
-    S3 --> S4["<b>4. Blueprint & Token Synthesis</b><br/>Palette WCAG 2.2 AA, AIDA/PAS sections, Avoid List"]
-    S4 --> S5["<b>5. Clean Export & Handoff</b><br/>Mermaid Unicode check, UTF-8 .md to ./output/"]
+    S2 --> S3["<b>3. Full Archetype Routing</b><br/>Read full raw prompts/awesome_frontend/ file (no summarizing)"]
+    S3 --> S4["<b>4. Blueprint & Incremental Build</b><br/>Step 1 Tokens & Hero first, then sequential sections"]
+    S4 --> S5["<b>5. Visual Self-Audit Loop</b><br/>Browser Desktop 1440px & Mobile 375px vs De-Slop Rubric"]
+    S5 -- "Cramped / Generic" --> S4
+    S5 -- "Visual Pass" --> S6["<b>6. Clean Export & Handoff</b><br/>Mermaid Unicode check, UTF-8 .md to ./output/"]
 ```
 
 ---
@@ -42,6 +44,14 @@ flowchart TD
    - **Tier 1 (Expert / Principal Architect)**: Technical depth, animation lifecycle cleanup, Core Web Vitals budgets, and proactive deep-dive offer.
    - **Tier 2 (Builder / Designer-Developer)**: Step-by-step Tailwind CSS v4 tokens, component hierarchy, and subtask breakdown offer.
    - **Tier 3 (Founder / Client)**: Plain business language focusing on brand impression, trust, conversion journey, and objective disclaimers (never guaranteeing 100% conversion or sales).
+7. **Full-Context Archetype Injection (No Summarizing)**:
+   - Always read the complete raw markdown file `prompts/awesome_frontend/<id>.md` (plus the palette archetype file when Vibe Mixing) without summarizing or truncating grid asymmetry, `clamp()` typography scale, negative space ratios, or Avoid List constraints.
+8. **Section-by-Section Incremental Build**:
+   - Never generate an entire multi-section landing page in one shot. Build sequentially: **Step 1** Design Tokens + Hero ONLY -> **Step 2** Editorial Narrative / Value Proposition -> **Step 3** Interactive Showcase / Asymmetric Bento Grid -> **Step 4** Verified/`[Demo Data]` Social Proof, Footer & compositor-only Motion.
+9. **Mandatory Visual Self-Audit Loop (Browser & Vision)**:
+   - After Hero (Step 1) and after Full Page (Step 4), launch a local preview/dev server (`python -m http.server 4173 --directory sites/<slug>` or `npm run dev`), capture **Desktop (`1440px`)** and **Mobile (`375px`)** screenshots, inspect against the De-Slop Guide in `README.md`, `cinematic-ui-ux`, and the 5-Point Visual Rubric (Grid Asymmetry, Typography Scale, Negative Space, Alignment/Overlap, Mobile Integrity), and refactor before reporting completion.
+10. **Visual Skill Priority**:
+    - Always activate `cinematic-ui-ux`, `atelier-ui`, and `design-taste-frontend` alongside `landing-page-architect` for every visual or UI generation task.
 
 ---
 

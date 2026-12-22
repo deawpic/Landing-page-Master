@@ -105,23 +105,27 @@ python -m harness.cli scaffold --site-slug baan-kiri --brand "Baan Kiri" --arche
 
 ---
 
-## 5. คู่มือ Vibe Coding: วงรอบการปั้นเว็บ 4 รอบ
+## 5. คู่มือ Vibe Coding: วงรอบการปั้นเว็บ 4 รอบ (+ Visual Self-Audit Loop)
 
-อย่าพยายามสั่งแก้ทุกอย่างในแชทเดียว! Vibe Coding ที่สวยและไม่พังคือการเดินเป็น **4 รอบสั้นๆ**:
+อย่าพยายามสั่งแก้ทุกอย่างในแชทเดียว! Vibe Coding ที่สวยและไม่พังคือการเดินเป็น **4 รอบสั้นๆ** โดยคั่นด้วย **Visual Self-Audit Loop** (เปิดเบราว์เซอร์แคปภาพหน้าจอ Desktop `1440px` และ Mobile `375px` มาให้ Agent วิจารณ์และแก้ด้วยสายตาจริง):
 
 ```mermaid
 flowchart TD
-    R1["<b>รอบ 1: First Impression (Vibe &amp; Skeleton)</b><br/>ปั้น Hero + โครงเรื่อง AIDA + ชุดสี/ฟอนต์จริง"] --> R2["<b>รอบ 2: Rhythm &amp; Motion</b><br/>เติมจังหวะการเลื่อน, Hover, Reveal แบบไม่กระตุก"]
-    R2 --> R3["<b>รอบ 3: Copy &amp; Conversion</b><br/>เกลาพาดหัว, ตัดคำเยิ่นเย้อ, โฟกัส CTA หลัก"]
-    R3 --> R4["<b>รอบ 4: De-Slop &amp; Safety Check</b><br/>ตรวจมือถือ, Contrast, SEO และรัน audit-page"]
+    R1["<b>รอบ 1: Tokens &amp; Hero Only</b><br/>อ่านไฟล์ Archetype เต็ม + ปั้น Hero"] --> VA1{"<b>Hero Visual Self-Audit</b><br/>Browser 1440px &amp; 375px"}
+    VA1 -- "แข็งทื่อ / ล้นจอ" --> R1
+    VA1 -- "ผ่าน" --> R2["<b>รอบ 2: Narrative, Showcase &amp; Motion</b><br/>Editorial Grid + transform/opacity"]
+    R2 --> R3["<b>รอบ 3: Copy, Proof &amp; Conversion</b><br/>เกลาพาดหัว, ตัดคำเยิ่นเย้อ, 1 Primary CTA"]
+    R3 --> R4["<b>รอบ 4: Full-Page De-Slop &amp; Audit</b><br/>Browser 1440px &amp; 375px + audit-page"]
+    R4 -- "พบ AI Slop / เพี้ยน" --> R2
+    R4 -- "ผ่านครบ" --> Ship["<b>พร้อมส่งมอบ</b><br/>Visual + Static Pass"]
 ```
 
 | รอบ | เป้าหมาย | กฎเหล็กของรอบนี้ |
 | :--- | :--- | :--- |
-| **รอบ 1: Vibe & Skeleton** | เปิดมาเห็น *"ใช่เลย อารมณ์นี้!"* | ยังไม่ต้องใส่ animation เยอะ เอาองค์ประกอบ สี ฟอนต์ และ Hero ให้ลงตัวก่อน |
-| **รอบ 2: Rhythm & Motion** | เว็บ *"มีชีวิต"* ตอนเลื่อนและชี้เมาส์ | ใช้เฉพาะ `transform` / `opacity` ลื่นๆ และต้องมี `prefers-reduced-motion` |
-| **รอบ 3: Copy & Conversion** | อ่าน 5 วินาทีเข้าใจว่าขายอะไรและกดตรงไหน | ห้ามแต่งสถิติ/รีวิวปลอม ใช้คำที่ชัด จริงใจ และมี CTA หลักเพียงจุดโฟกัสเดียว |
-| **รอบ 4: De-Slop & Polish** | ตัดกลิ่น *"เว็บ AI ทำ"* ออกให้หมด | เช็กหน้าจอมือถือ, รัน `audit-page`, และแก้เฉพาะจุดที่ยังไม่ผ่าน (ไม่รื้อใหม่หมด) |
+| **รอบ 1: Tokens & Hero Only** | เปิดมาเห็น *"ใช่เลย อารมณ์นี้!"* | อ่านไฟล์ `prompts/awesome_frontend/<id>.md` แบบเต็มไม่ย่อ สร้างเฉพาะ Tokens + **Hero Section** แล้วเปิดเบราว์เซอร์แคปภาพ Desktop `1440px` / Mobile `375px` ตรวจก่อนไปต่อ |
+| **รอบ 2: Narrative, Showcase & Motion** | เว็บ *"มีจังหวะและมีชีวิต"* ตอนเลื่อน | วาง Section 2–3 แบบ Asymmetric/Editorial (ห้ามการ์ด SaaS ซ้ำๆ) ใช้เฉพาะ `transform` / `opacity` ลื่นๆ พร้อม `prefers-reduced-motion` |
+| **รอบ 3: Copy, Proof & Conversion** | อ่าน 5 วินาทีเข้าใจว่าขายอะไรและกดตรงไหน | ห้ามแต่งสถิติ/รีวิวปลอม (ใช้ `[Demo Data]` หากเป็นตัวอย่าง) ใช้คำชัด จริงใจ และมี CTA หลักเพียงจุดโฟกัสเดียว |
+| **รอบ 4: Full-Page Visual Audit & De-Slop** | ตัดกลิ่น *"เว็บ AI ทำ"* ออกให้หมด | แคปภาพทั้งหน้า Desktop `1440px` + Mobile `375px` เทียบ 5-Point Visual Rubric & De-Slop Guide, รัน `audit-page` และแก้เฉพาะจุดที่ยังไม่ผ่าน |
 
 ---
 
@@ -138,6 +142,54 @@ flowchart TD
 | **ข้อความดูเป็น AI จืดๆ** | *"เขียน Copywriting ใหม่ตามโครงสร้าง AIDA/PAS ตัดคำโฆษณาเวอร์ๆ ออก (เช่น 'ปฏิวัติวงการ', 'ดีที่สุดในโลก') ห้ามแต่งตัวเลขหรือรีวิวปลอม"* |
 | **จัดหน้าให้รองรับมือถือ** | *"ตรวจ responsive ที่ความกว้าง 375px, 768px และ 1440px แก้ส่วนที่ล้นแนวนอน ปรับขนาดฟอนต์ด้วย `clamp()` และทำให้ปุ่มกดง่ายบนมือถือ"* |
 | **ตรวจความเรียบร้อยก่อนส่ง** | *"รัน `python -m harness.cli audit-page --path sites/<slug>` แล้วสรุปเฉพาะจุดที่ต้องแก้จริง ห้ามเขียนหรือรัน unit test เว้นแต่ฉันสั่ง"* |
+
+### Master Starter Prompts สำหรับ Antigravity Desktop (Copy & Paste)
+
+> [!TIP]
+> **Hybrid Model Strategy & เคล็ดลับสำหรับโมเดลระดับ Medium:** หากใช้โมเดลเน้นความเร็ว (เช่น Helium Medium) แนะนำให้สลับไปใช้โมเดลเน้น Reasoning/Coding สูงสุดชั่วคราวใน **Step 1 (วาง `DESIGN.md`, CSS Grid หลัก และ Hero)** หรือย้ำท้ายคำสั่งว่า *"ดูตัวอย่างโครงสร้าง CSS Grid และสัดส่วนฟอนต์ `clamp()` จากไฟล์ archetype ที่เลือกมาใช้เป็นฐาน ห้ามลดทอนโครงสร้างหลัก"* แล้วใช้ **Visual Self-Audit Loop** ตรวจภาพจริงทุกครั้ง
+
+#### คำสั่งเปิด Preview Server สำหรับ Visual Loop
+
+```powershell
+# สำหรับเว็บ HTML/CSS/JS ล้วน (ไม่ต้องติดตั้งเพิ่ม)
+python -m http.server 4173 --directory sites\<slug>
+
+# สำหรับโปรเจกต์ Vite / React
+cd sites\<slug>; npm run dev
+```
+
+#### Prompt 1: เริ่มปั้นเว็บใหม่ (Step 1 — Full Archetype + Tokens + Hero Only + Visual Self-Audit)
+
+```text
+อ่านกฎทั้งหมดใน @AGENTS.md รวมถึงกฎ MANDATORY VISUAL & EXECUTION PROTOCOL อย่างเคร่งครัด
+
+ฉันต้องการสร้าง Landing Page ให้แบรนด์: [ใส่ชื่อแบรนด์]
+ธุรกิจ/สินค้า: [อธิบายสั้นๆ]
+อารมณ์ที่ต้องการ (Vibe): [เช่น หรูหรา ลึกลับ / มินิมอลแบบแกลเลอรี / ล้ำยุคแบบไซไฟ]
+เป้าหมายหลัก (1 Action): [เช่น จองคิว / สมัครทดลองใช้ / สั่งซื้อ]
+
+เริ่มทำงานตามลำดับดังนี้:
+1. เลือก Archetype ที่เหมาะสมที่สุดจาก @prompts/awesome_frontend/ (หรือผสม 2 สไตล์) และอ่านไฟล์ต้นฉบับนั้นให้ครบทุกบรรทัด
+2. สร้างโฟลเดอร์โปรเจกต์ที่ sites/[ชื่อ-slug] พร้อมไฟล์ DESIGN.md และ src/tokens.css และสร้าง **เฉพาะส่วน Hero Section** ให้เสร็จสมบูรณ์ก่อน
+3. รันเซิร์ฟเวอร์ เปิดเบราว์เซอร์เพื่อแคปภาพหน้าจอ Hero Section ทั้ง Desktop (1440px) และ Mobile (375px) มาตรวจสอบความสวยงาม ระยะห่าง และการซ้อนทับด้วยตัวคุณเอง ปรับแก้จนผ่านเกณฑ์ 5-Point Visual Rubric แล้วค่อยสรุปให้ฉันตรวจก่อนไปทำ Section ถัดไป
+```
+
+#### Prompt 2: สร้าง Section ถัดไป (Step 2–3 — Editorial Rhythm + Desktop/Mobile Screenshot Audit)
+
+```text
+Hero Section ผ่านแล้ว ให้ดำเนินการสร้าง Section ที่ 2 และ 3 ต่อตามกฎใน @AGENTS.md
+- ห้ามใช้ Card Grid สี่เหลี่ยมซ้ำๆ แบบเว็บทั่วไป ให้ใช้การจัดวางแบบ Editorial มีจังหวะใหญ่-เล็ก และพื้นที่ว่างหายใจได้
+- ใช้แอนิเมชันเฉพาะ transform / opacity และมี prefers-reduced-motion รองรับ
+- เมื่อเขียนโค้ดเสร็จ ให้แคปภาพหน้าจอในเบราว์เซอร์ทั้งขนาด Desktop (1440px) และ Mobile (375px) มาตรวจเช็กความเรียบร้อยและแก้จุดบกพร่องให้เรียบร้อยก่อนรายงานผล
+```
+
+#### Prompt 3: ยกระดับหน้าเว็บเดิมที่ดูจืด (De-Slop & Visual Polish Loop)
+
+```text
+เปิดหน้าเว็บใน sites/[ชื่อ-slug] บนเบราว์เซอร์ แคปภาพหน้าจอตั้งแต่บนลงล่างทั้ง Desktop (1440px) และ Mobile (375px) แล้ววิจารณ์งานดีไซน์ปัจจุบันตามเช็กลิสต์ De-Slop Guide ใน @README.md และ @.agents/skills/cinematic-ui-ux/SKILL.md
+
+จากนั้นให้ปรับปรุง CSS, Typography Scale (clamp()), การซ้อนเลเยอร์ พื้นที่ว่าง และจังหวะแอนิเมชันใหม่ให้ดูมีมิติและมีเอกลักษณ์เทียบเท่าต้นแบบใน @prompts/awesome_frontend/ แล้วแคปภาพหน้าจอเปรียบเทียบผลลัพธ์พร้อมรัน audit-page อีกครั้ง
+```
 
 ---
 

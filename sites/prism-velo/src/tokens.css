@@ -1,0 +1,89 @@
+/* PRISM V1 / VOID Edition — 01-void Cinematic Luxury Design Tokens */
+:root {
+  --bg-void: #080808;
+  --bg-elevated: #0e0e10;
+  --bg-panel: #121215;
+
+  --text-primary: #f5f5f4;
+  --text-secondary: #d4d4d8;
+  --text-muted: #a1a1aa;
+
+  --line-subtle: rgba(245, 245, 244, 0.1);
+  --line-strong: rgba(245, 245, 244, 0.28);
+
+  /* Default Metallic Finish: Obsidian Matte */
+  --m-highlight: #f5f5f4;
+  --m-mid: #a1a1aa;
+  --m-dark: #27272a;
+  --m-rim: #d4d4d8;
+  --m-core: #f5f5f4;
+  --m-accent: #e4e4e7;
+
+  --grad-metal: linear-gradient(
+    118deg,
+    var(--m-highlight) 0%,
+    var(--m-rim) 28%,
+    var(--m-mid) 56%,
+    var(--m-dark) 82%,
+    var(--m-rim) 100%
+  );
+
+  --grad-specular: linear-gradient(
+    118deg,
+    rgba(255, 255, 255, 0.85) 0%,
+    rgba(245, 245, 244, 0.22) 32%,
+    rgba(8, 8, 8, 0.45) 68%,
+    rgba(212, 212, 216, 0.5) 100%
+  );
+
+  --font-display: "Space Grotesk", "IBM Plex Sans Thai", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans Thai", "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 999px;
+
+  --container-max: 1200px;
+  --header-height: 68px;
+}
+
+/* Finish: Obsidian Matte */
+html[data-finish="obsidian"] {
+  --m-highlight: #f5f5f4;
+  --m-mid: #71717a;
+  --m-dark: #18181b;
+  --m-rim: #d4d4d8;
+  --m-core: #e4e4e7;
+  --m-accent: #f5f5f4;
+}
+
+/* Finish: Brushed Titanium */
+html[data-finish="titanium"] {
+  --m-highlight: #fafafa;
+  --m-mid: #a1a1aa;
+  --m-dark: #3f3f46;
+  --m-rim: #e4e4e7;
+  --m-core: #f5f5f4;
+  --m-accent: #d4d4d8;
+}
+
+/* Finish: Raw Aluminum */
+html[data-finish="aluminum"] {
+  --m-highlight: #ffffff;
+  --m-mid: #d4d4d8;
+  --m-dark: #52525b;
+  --m-rim: #f4f4f5;
+  --m-core: #fafafa;
+  --m-accent: #e4e4e7;
+}
+
+/* Finish: Graphite Satin */
+html[data-finish="graphite"] {
+  --m-highlight: #d4d4d8;
+  --m-mid: #52525b;
+  --m-dark: #111113;
+  --m-rim: #a1a1aa;
+  --m-core: #d4d4d8;
+  --m-accent: #a1a1aa;
+}

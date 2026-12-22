@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="th" data-finish="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VOID V1 — จักรยานไฟฟ้าแอโรไดนามิกระดับ Cinematic Luxury | Exploded View</title>
+    <meta
+      name="description"
+      content="VOID V1 จักรยานไฟฟ้าคาร์บอนโมโนค็อกสไตล์ 01-void Cinematic Luxury พื้นหลังดำ Obsidian ไทเทเนียมซิลเวอร์ แสงเฉียงคม และประสบการณ์เลื่อนแยกชิ้นส่วน (Exploded View)"
+    />
+    <meta property="og:title" content="VOID V1 — Cinematic Luxury Aero E-Bike" />
+    <meta
+      property="og:description"
+      content="วิศวกรรมแห่งความเงียบ แสงเฉียงคมระดับสตูดิโอ และมุมมองแยกชิ้นส่วน 7 โมดูล"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/tokens.css" />
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหาหลัก</a>
+
+    <!-- Almost Invisible Minimal Navigation (01-void) -->
+    <header class="site-header" id="site-header">
+      <a class="brand-mark" href="#exploded-stage" aria-label="VOID V1 หน้าแรก">
+        <span>VOID</span>
+        <span class="brand-rule" aria-hidden="true"></span>
+        <span class="brand-ver">V1</span>
+      </a>
+
+      <nav class="site-nav" aria-label="เมนูนำทางหลัก">
+        <a href="#exploded-stage">EXPLODED</a>
+        <a href="#specifications">SPECS</a>
+        <a href="#materials">FINISH</a>
+        <button type="button" class="nav-cart-trigger" id="nav-cart-trigger" aria-label="เปิดตะกร้าสาธิต">
+          CART (<span id="nav-cart-count">0</span>)
+        </button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- PINNED SCROLL STORYTELLING STAGE -->
+      <section
+        id="exploded-stage"
+        class="exploded-runway"
+        aria-label="มุมมองหลักและการแยกชิ้นส่วนจักรยาน VOID V1"
+      >
+        <div class="stage-sticky" id="stage-sticky">
+          <!-- Dramatic Directional Studio Lighting (Monochrome 01-void) -->
+          <div class="studio-light-field" aria-hidden="true">
+            <div class="key-light-follow" id="key-light-follow"></div>
+            <div class="beam beam-primary"></div>
+            <div class="beam beam-secondary"></div>
+            <div class="beam beam-hairline-1"></div>
+            <div class="beam beam-hairline-2"></div>
+            <div class="floor-horizon"></div>
+          </div>
+
+          <!-- LAYER 1: Oversized Editorial Typography BEHIND Product -->
+          <div class="bg-type-layer">
+            <p class="hero-eyebrow">01-VOID · MONOCOQUE AERO E-BIKE · CONCEPT</p>
+            <h1 class="giant-wordmark" id="giant-wordmark">
+              <span class="word-top">RIDE THE</span>
+              <span class="word-bottom">VOID</span>
+            </h1>
+            <p class="bg-type-sub" aria-hidden="true">
+              T1100 CARBON · BRUSHED TITANIUM · 7 PRECISION MODULES
+            </p>
+          </div>
+
+          <!-- LAYER 2: Multi-Layer Metallic Exploded Bicycle SVG -->
+          <div class="bike-stage-wrap" id="bike-stage-wrap">
+            <svg
+              id="void-bike-svg"
+              class="void-bike-svg"
+              viewBox="0 0 1200 700"
+              role="img"
+              aria-label="ภาพเวกเตอร์จักรยานไฟฟ้า VOID V1 โทนสีดำ Obsidian และไทเทเนียมซิลเวอร์ที่แยกชิ้นส่วนได้เมื่อเลื่อนหน้าจอ"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <defs>
+                <!-- Brushed Titanium / Metallic Frame Gradient -->
+                <linearGradient id="grad-metal-frame" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--m-highlight)" />
+                  <stop offset="28%" stop-color="var(--m-rim)" />
+                  <stop offset="56%" stop-color="var(--m-mid)" />
+                  <stop offset="82%" stop-color="var(--m-dark)" />
+                  <stop offset="100%" stop-color="var(--m-rim)" />
+                </linearGradient>
+
+                <!-- Razor-Sharp White Specular Slash -->
+                <linearGradient id="grad-specular-slash" x1="12%" y1="0%" x2="88%" y2="100%">
+                  <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92" />
+                  <stop offset="28%" stop-color="#F5F5F4" stop-opacity="0.24" />
+                  <stop offset="58%" stop-color="#080808" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="var(--m-rim)" stop-opacity="0.52" />
+                </linearGradient>
+
+                <!-- Matte Carbon Aero Disc Surface -->
+                <radialGradient id="grad-carbon-disc" cx="40%" cy="28%" r="72%">
+                  <stop offset="0%" stop-color="#323236" />
+                  <stop offset="42%" stop-color="#141416" />
+                  <stop offset="84%" stop-color="#0A0A0B" />
+                  <stop offset="100%" stop-color="#050505" />
+                </radialGradient>
+
+                <!-- Anodized Core Pack -->
+                <linearGradient id="grad-battery-core" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="var(--m-dark)" />
+                  <stop offset="35%" stop-color="var(--m-rim)" />
+                  <stop offset="68%" stop-color="#FFFFFF" />
+                  <stop offset="100%" stop-color="var(--m-mid)" />
+                </linearGradient>
+
+                <!-- Machined Rim Ring -->
+                <linearGradient id="grad-rim-ring" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="var(--m-dark)" />
+                  <stop offset="32%" stop-color="var(--m-rim)" />
+                  <stop offset="58%" stop-color="#FFFFFF" />
+                  <stop offset="84%" stop-color="var(--m-mid)" />
+                  <stop offset="100%" stop-color="var(--m-highlight)" />
+                </linearGradient>
+
+                <!-- Brushed Rotor -->
+                <linearGradient id="grad-rotor" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#F5F5F4" />
+                  <stop offset="50%" stop-color="#71717A" />
+                  <stop offset="100%" stop-color="#E4E4E7" />
+                </linearGradient>
+
+                <!-- Subtle White Specular Bloom -->
+                <filter id="glow-white" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="4" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <!-- Ground Cast Shadow -->
+              <g id="part-shadow" class="bike-part">
+                <ellipse cx="600" cy="596" rx="370" ry="16" fill="#F5F5F4" opacity="0.06" />
+                <ellipse cx="600" cy="596" rx="330" ry="10" fill="#000000" opacity="0.88" />
+              </g>
+
+              <!-- Thin Technical Annotation Lines (01-void) -->
+              <g id="explosion-guides" class="explosion-guides" aria-hidden="true">
+                <line x1="330" y1="455" x2="180" y2="515" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+                <line x1="875" y1="455" x2="1025" y2="505" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+                <line x1="470" y1="220" x2="365" y2="128" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+                <line x1="785" y1="205" x2="900" y2="112" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+                <line x1="655" y1="335" x2="735" y2="415" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+                <line x1="560" y1="455" x2="500" y2="545" stroke="#D4D4D8" stroke-width="0.75" stroke-dasharray="3 5" />
+              </g>
+
+              <!-- PART 1: REAR AERO WHEEL -->
+              <g id="part-rear-wheel" class="bike-part" data-part="rear-wheel">
+                <circle cx="330" cy="455" r="134" fill="#0B0B0C" stroke="#18181B" stroke-width="18" />
+                <circle cx="330" cy="455" r="118" fill="url(#grad-carbon-disc)" stroke="url(#grad-rim-ring)" stroke-width="5.5" />
+                <g opacity="0.92">
+                  <path d="M330 455 L268 356 L286 347 L330 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M330 455 L443 425 L446 444 L330 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M330 455 L352 570 L332 572 L330 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M330 455 L224 503 L217 485 L330 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                </g>
+                <circle
+                  cx="330"
+                  cy="455"
+                  r="96"
+                  fill="none"
+                  stroke="#F5F5F4"
+                  stroke-width="1"
+                  stroke-dasharray="90 36 45 24"
+                  opacity="0.45"
+                />
+                <circle cx="330" cy="455" r="24" fill="#0E0E10" stroke="url(#grad-rim-ring)" stroke-width="2.5" />
+                <circle cx="330" cy="455" r="9" fill="#F5F5F4" />
+              </g>
+
+              <!-- PART 2: REAR DISC BRAKE ROTOR -->
+              <g id="part-rear-brake" class="bike-part" data-part="rear-brake">
+                <circle cx="330" cy="455" r="44" fill="none" stroke="url(#grad-rotor)" stroke-width="6.5" stroke-dasharray="14 4" />
+                <circle cx="330" cy="455" r="32" fill="none" stroke="var(--m-rim)" stroke-width="1.5" />
+                <path d="M294 420 L318 412 L322 436 L298 442 Z" fill="#27272A" stroke="#F5F5F4" stroke-width="0.9" />
+              </g>
+
+              <!-- PART 3: FRONT AERO WHEEL -->
+              <g id="part-front-wheel" class="bike-part" data-part="front-wheel">
+                <circle cx="875" cy="455" r="134" fill="#0B0B0C" stroke="#18181B" stroke-width="18" />
+                <circle cx="875" cy="455" r="118" fill="url(#grad-carbon-disc)" stroke="url(#grad-rim-ring)" stroke-width="5.5" />
+                <g opacity="0.92">
+                  <path d="M875 455 L936 356 L918 347 L875 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M875 455 L762 425 L759 444 L875 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M875 455 L853 570 L873 572 L875 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                  <path d="M875 455 L981 503 L988 485 L875 455 Z" fill="#18181B" stroke="url(#grad-metal-frame)" stroke-width="0.7" />
+                </g>
+                <circle
+                  cx="875"
+                  cy="455"
+                  r="96"
+                  fill="none"
+                  stroke="#F5F5F4"
+                  stroke-width="1"
+                  stroke-dasharray="70 30 110 22"
+                  opacity="0.45"
+                />
+                <circle cx="875" cy="455" r="24" fill="#0E0E10" stroke="url(#grad-rim-ring)" stroke-width="2.5" />
+                <circle cx="875" cy="455" r="9" fill="#F5F5F4" />
+              </g>
+
+              <!-- PART 4: FRONT DISC BRAKE ROTOR -->
+              <g id="part-front-brake" class="bike-part" data-part="front-brake">
+                <circle cx="875" cy="455" r="46" fill="none" stroke="url(#grad-rotor)" stroke-width="6.5" stroke-dasharray="14 4" />
+                <circle cx="875" cy="455" r="34" fill="none" stroke="var(--m-rim)" stroke-width="1.5" />
+                <path d="M840 422 L862 414 L866 438 L844 445 Z" fill="#27272A" stroke="#F5F5F4" stroke-width="0.9" />
+              </g>
+
+              <!-- PART 5: SOLID-STATE BATTERY CORE PACK -->
+              <g id="part-battery" class="bike-part" data-part="battery">
+                <path
+                  d="M600 412 L746 276 L768 298 L622 434 Z"
+                  fill="#101012"
+                  stroke="url(#grad-metal-frame)"
+                  stroke-width="2.2"
+                />
+                <path
+                  d="M622 406 L740 296 L750 306 L632 416 Z"
+                  fill="url(#grad-battery-core)"
+                  filter="url(#glow-white)"
+                />
+                <line x1="650" y1="378" x2="660" y2="388" stroke="#080808" stroke-width="3" />
+                <line x1="680" y1="350" x2="690" y2="360" stroke="#080808" stroke-width="3" />
+                <line x1="710" y1="322" x2="720" y2="332" stroke="#080808" stroke-width="3" />
+                <text
+                  x="676"
+                  y="386"
+                  fill="#F5F5F4"
+                  font-family="JetBrains Mono, monospace"
+                  font-size="10.5"
+                  font-weight="600"
+                  letter-spacing="1.5"
+                  transform="rotate(-43 676 386)"
+                >
+                  720Wh CORE
+                </text>
+              </g>
+
+              <!-- PART 6: CARBON MONOCOQUE MAIN FRAME -->
+              <g id="part-frame" class="bike-part" data-part="frame">
+                <path
+                  d="M330 455 L560 455 L498 258 L330 455 Z"
+                  fill="none"
+                  stroke="#0C0C0E"
+                  stroke-width="26"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M330 455 L560 455 L498 258 L330 455 Z"
+                  fill="none"
+                  stroke="url(#grad-metal-frame)"
+                  stroke-width="17"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M490 250 L785 215 L772 268 L578 468 L542 468 L480 264 Z"
+                  fill="#0D0D0F"
+                  stroke="url(#grad-metal-frame)"
+                  stroke-width="3.2"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M525 276 L732 252 L718 286 L574 420 L558 416 Z"
+                  fill="#080808"
+                  stroke="rgba(212,212,216,0.35)"
+                  stroke-width="1"
+                />
+                <path
+                  d="M495 250 L782 216 L776 238 L502 272 Z"
+                  fill="url(#grad-specular-slash)"
+                  opacity="0.78"
+                />
+                <text
+                  x="618"
+                  y="251"
+                  fill="#F5F5F4"
+                  font-family="Space Grotesk, sans-serif"
+                  font-size="16"
+                  font-weight="700"
+                  letter-spacing="8"
+                  transform="rotate(-7 618 251)"
+                >
+                  VOID V1
+                </text>
+              </g>
+
+              <!-- PART 7: AERO MONOCOQUE FORK -->
+              <g id="part-fork" class="bike-part" data-part="fork">
+                <path
+                  d="M768 216 L802 210 L892 455 L862 458 Z"
+                  fill="#0D0D0F"
+                  stroke="url(#grad-metal-frame)"
+                  stroke-width="2.8"
+                  stroke-linejoin="round"
+                />
+                <line
+                  x1="794"
+                  y1="226"
+                  x2="880"
+                  y2="444"
+                  stroke="#F5F5F4"
+                  stroke-width="2.2"
+                  filter="url(#glow-white)"
+                />
+              </g>
+
+              <!-- PART 8: CARBON BELT DRIVETRAIN & MID-DRIVE -->
+              <g id="part-drivetrain" class="bike-part" data-part="drivetrain">
+                <path
+                  d="M330 434 L560 416 L560 494 L330 476 Z"
+                  fill="none"
+                  stroke="#A1A1AA"
+                  stroke-width="3"
+                  stroke-dasharray="9 4"
+                />
+                <circle cx="330" cy="455" r="20" fill="#141416" stroke="#D4D4D8" stroke-width="2" />
+                <circle cx="560" cy="455" r="44" fill="#0E0E10" stroke="url(#grad-metal-frame)" stroke-width="3.2" />
+                <circle cx="560" cy="455" r="28" fill="#18181B" stroke="#D4D4D8" stroke-width="1.5" />
+                <path
+                  d="M560 455 L638 518 L628 532 L548 468 Z"
+                  fill="#F5F5F4"
+                  stroke="#27272A"
+                  stroke-width="1.5"
+                />
+                <rect x="618" y="516" width="52" height="12" rx="2" fill="#27272A" stroke="#F5F5F4" stroke-width="1" />
+                <circle cx="560" cy="455" r="9" fill="#F5F5F4" />
+              </g>
+
+              <!-- PART 9: AERO SEATPOST & SADDLE -->
+              <g id="part-saddle" class="bike-part" data-part="saddle">
+                <path d="M484 256 L458 182 L478 176 L504 250 Z" fill="#0E0E10" stroke="url(#grad-metal-frame)" stroke-width="2.2" />
+                <path
+                  d="M396 172 C425 162, 472 162, 536 170 L542 184 L410 184 Z"
+                  fill="#18181B"
+                  stroke="url(#grad-metal-frame)"
+                  stroke-width="2.5"
+                />
+                <rect x="394" y="170" width="18" height="4" rx="1" fill="#F5F5F4" filter="url(#glow-white)" />
+              </g>
+
+              <!-- PART 10: INTEGRATED COCKPIT -->
+              <g id="part-cockpit" class="bike-part" data-part="cockpit">
+                <path d="M770 218 L758 172 L836 164 L848 188 L792 198 Z" fill="#0E0E10" stroke="url(#grad-metal-frame)" stroke-width="2.5" />
+                <path
+                  d="M830 176 C878 176, 898 205, 868 232 L836 232"
+                  fill="none"
+                  stroke="#F5F5F4"
+                  stroke-width="9"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M830 176 C878 176, 898 205, 868 232 L836 232"
+                  fill="none"
+                  stroke="#27272A"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                />
+                <polygon
+                  points="856,184 1030,136 1030,226 856,202"
+                  fill="#F5F5F4"
+                  opacity="0.06"
+                />
+                <rect x="844" y="182" width="14" height="8" rx="1" fill="#FFFFFF" filter="url(#glow-white)" />
+              </g>
+
+              <!-- TECHNICAL ANNOTATIONS (01-void hairline callouts) -->
+              <g id="callout-layer" class="callout-layer" aria-hidden="true">
+                <g transform="translate(88, 520)">
+                  <text class="callout-code">01 / REAR DISC</text>
+                  <text class="callout-title">ล้อดิสก์คาร์บอนด้านหลัง</text>
+                </g>
+                <g transform="translate(950, 520)">
+                  <text class="callout-code">02 / FRONT AERO</text>
+                  <text class="callout-title">ล้อหน้าขอบลึก 700c</text>
+                </g>
+                <g transform="translate(260, 102)">
+                  <text class="callout-code">03 / SADDLE</text>
+                  <text class="callout-title">เบาะคาร์บอน + แถบไฟท้าย</text>
+                </g>
+                <g transform="translate(822, 86)">
+                  <text class="callout-code">04 / COCKPIT</text>
+                  <text class="callout-title">แฮนด์ชิ้นเดียว CNC</text>
+                </g>
+                <g transform="translate(718, 434)">
+                  <text class="callout-code">05 / CORE PACK</text>
+                  <text class="callout-title">แบตเตอรี่สไลด์ 720Wh</text>
+                </g>
+                <g transform="translate(425, 578)">
+                  <text class="callout-code">06 / DRIVETRAIN</text>
+                  <text class="callout-title">สายพานคาร์บอนเงียบ</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- LAYER 3: Razor-Thin Hollow Stroke Echo IN FRONT -->
+          <div class="front-echo-layer" aria-hidden="true">
+            <span class="echo-wordmark">VOID</span>
+          </div>
+
+          <!-- Minimal Quiet Technical Scrubber Dock (No excessive glass) -->
+          <div class="stage-hud">
+            <div class="hud-phase-block">
+              <span class="hud-label">SEQUENCE</span>
+              <span class="hud-phase-text" id="hud-phase-text">01 · EMERGE</span>
+              <span class="hud-percent" id="hud-percent">0%</span>
+            </div>
+
+            <div class="hud-slider-wrap">
+              <label class="sr-only" for="explode-slider">ปรับระดับการแยกชิ้นส่วนจักรยาน</label>
+              <input
+                type="range"
+                id="explode-slider"
+                min="0"
+                max="100"
+                value="0"
+                step="1"
+                aria-label="สไลเดอร์แยกชิ้นส่วน 0 ถึง 100 เปอร์เซ็นต์"
+              />
+            </div>
+
+            <div class="hud-actions">
+              <button type="button" class="btn-hud" id="btn-toggle-explode">EXPLODE</button>
+              <a href="#purchase" class="btn-magnetic" id="hero-cta">CONFIGURE</a>
+            </div>
+          </div>
+
+          <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+            <span>SCROLL TO SEPARATE</span>
+            <span class="scroll-line"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: EDITORIAL TECHNICAL SPECIFICATION LEDGER (No Card Spam) -->
+      <section id="specifications" class="section-block" aria-labelledby="specs-heading">
+        <div class="container">
+          <div class="section-header-split">
+            <div>
+              <p class="section-kicker">02 · TECHNICAL SPECIFICATIONS</p>
+              <h2 id="specs-heading" class="section-title">ความแม่นยำระดับอุตสาหกรรมใน 6 โมดูลหลัก</h2>
+            </div>
+            <p class="section-lead">
+              ออกแบบตามแนวทาง 01-void ที่ตัดทอนองค์ประกอบส่วนเกิน เหลือไว้เพียงโครงสร้างคาร์บอน
+              ไทเทเนียม และแสงเงาที่คมชัด
+              <span class="concept-note">(ตัวเลขทั้งหมดเป็น Concept Spec เชิงแนวคิด)</span>
+            </p>
+          </div>
+
+          <div class="spec-ledger" role="list">
+            <article class="spec-row" role="listitem" data-highlight="frame">
+              <span class="spec-index">01</span>
+              <h3 class="spec-name">เฟรมโมโนค็อก T1100</h3>
+              <p class="spec-desc">ขึ้นรูปชิ้นเดียวไร้รอยต่อ ซ่อนช่องเก็บสายและแบตเตอรี่ภายในท่อทรงลิ่ม</p>
+              <span class="spec-metric">MONOCOQUE CARBON</span>
+            </article>
+
+            <article class="spec-row" role="listitem" data-highlight="battery">
+              <span class="spec-index">02</span>
+              <h3 class="spec-name">แกนแบตเตอรี่ถอดเร็ว 720Wh</h3>
+              <p class="spec-desc">โครงอะลูมิเนียมกลึงเงา สไลด์ออกจากท่อเฉียงได้ทันทีเพื่อชาร์จภายนอก</p>
+              <span class="spec-metric">720Wh · QUICK-LOCK</span>
+            </article>
+
+            <article class="spec-row" role="listitem" data-highlight="drivetrain">
+              <span class="spec-index">03</span>
+              <h3 class="spec-name">ชุดขับสายพานคาร์บอน</h3>
+              <p class="spec-desc">ปราศจากเสียงโซ่และคราบน้ำมัน เชื่อมต่อมอเตอร์แกนกลางแบบซ่อนตัว</p>
+              <span class="spec-metric">BELT · MID-DRIVE</span>
+            </article>
+
+            <article class="spec-row" role="listitem" data-highlight="cockpit">
+              <span class="spec-index">04</span>
+              <h3 class="spec-name">แฮนด์แอโรชิ้นเดียว + ไฟหน้าคม</h3>
+              <p class="spec-desc">สายสัญญาณเดินภายในทั้งหมด พร้อมไฟหน้าเส้นเดียวตัดความมืด</p>
+              <span class="spec-metric">INTEGRATED CNC</span>
+            </article>
+
+            <article class="spec-row" role="listitem" data-highlight="front-wheel">
+              <span class="spec-index">05</span>
+              <h3 class="spec-name">ล้อดิสก์คาร์บอน 4 ก้าน</h3>
+              <p class="spec-desc">ออกแบบใบพัดแบบแบนตัดกระแสลมด้านข้าง เสริมขอบโลหะปัดเงา</p>
+              <span class="spec-metric">700c · AERO BLADE</span>
+            </article>
+
+            <article class="spec-row" role="listitem" data-highlight="front-brake">
+              <span class="spec-index">06</span>
+              <h3 class="spec-name">ดิสก์เบรกไฮดรอลิกลอยตัว</h3>
+              <p class="spec-desc">จานเบรกเจาะรูระบายความร้อนไว ควบคุมแรงเบรกได้ละเอียดแม่นยำ</p>
+              <span class="spec-metric">160mm · DUAL PISTON</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: METALLIC MATERIAL & FINISH CONFIGURATOR -->
+      <section id="materials" class="section-block" aria-labelledby="material-heading">
+        <div class="container">
+          <div class="config-layout">
+            <div class="config-copy">
+              <p class="section-kicker">03 · MATERIAL &amp; FINISH</p>
+              <h2 id="material-heading" class="section-title">เลือกผิวสัมผัสโลหะ</h2>
+              <p class="section-lead">
+                สลับผิววัสดุจริงบนฉากแยกชิ้นส่วนด้านบน ทั้งสีดำด้าน Obsidian ไทเทเนียมปัดเงา
+                อะลูมิเนียมดิบ และกราไฟต์ซาติน
+              </p>
+
+              <div class="finish-list" role="radiogroup" aria-label="เลือกผิวสัมผัสโลหะ">
+                <button
+                  type="button"
+                  class="finish-option is-active"
+                  data-finish="obsidian"
+                  data-label="Obsidian Matte"
+                  data-price="189000"
+                  role="radio"
+                  aria-checked="true"
+                >
+                  <span class="finish-chip chip-obsidian" aria-hidden="true"></span>
+                  <span class="finish-meta">
+                    <strong>Obsidian Matte</strong>
+                    <small>ดำด้านลึก · ขอบเงินบาง</small>
+                  </span>
+                  <span class="finish-delta">STANDARD</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="finish-option"
+                  data-finish="titanium"
+                  data-label="Brushed Titanium"
+                  data-price="204000"
+                  role="radio"
+                  aria-checked="false"
+                >
+                  <span class="finish-chip chip-titanium" aria-hidden="true"></span>
+                  <span class="finish-meta">
+                    <strong>Brushed Titanium</strong>
+                    <small>ไทเทเนียมปัดลายเส้นตรง</small>
+                  </span>
+                  <span class="finish-delta">+15,000 THB</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="finish-option"
+                  data-finish="aluminum"
+                  data-label="Raw Aluminum"
+                  data-price="199000"
+                  role="radio"
+                  aria-checked="false"
+                >
+                  <span class="finish-chip chip-aluminum" aria-hidden="true"></span>
+                  <span class="finish-meta">
+                    <strong>Raw Aluminum</strong>
+                    <small>เงินสว่างผิวกลึงอุตสาหกรรม</small>
+                  </span>
+                  <span class="finish-delta">+10,000 THB</span>
+                </button>
+
+                <button
+                  type="button"
+                  class="finish-option"
+                  data-finish="graphite"
+                  data-label="Graphite Satin"
+                  data-price="195000"
+                  role="radio"
+                  aria-checked="false"
+                >
+                  <span class="finish-chip chip-graphite" aria-hidden="true"></span>
+                  <span class="finish-meta">
+                    <strong>Graphite Satin</strong>
+                    <small>เทากราไฟต์สะท้อนแสงนุ่ม</small>
+                  </span>
+                  <span class="finish-delta">+6,000 THB</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="finish-stage" aria-hidden="true">
+              <div class="finish-beam finish-beam-1"></div>
+              <div class="finish-beam finish-beam-2"></div>
+              <div class="finish-readout">
+                <span class="readout-label">ACTIVE SURFACE</span>
+                <strong id="active-finish-name">OBSIDIAN MATTE</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: MINIMALIST PURCHASE INTERFACE & DEMO CART (01-void) -->
+      <section id="purchase" class="section-block purchase-section" aria-labelledby="purchase-heading">
+        <div class="container">
+          <div class="purchase-bar">
+            <div class="purchase-summary">
+              <p class="section-kicker">04 · EDITION RESERVATION (DEMO)</p>
+              <h2 id="purchase-heading" class="purchase-title">VOID V1 — <span id="selected-finish-label">Obsidian Matte</span></h2>
+              <p class="purchase-note">
+                ราคาและระบบตะกร้านี้เป็นตัวอย่างสาธิตเชิงแนวคิด (Demo Cart) ไม่มีการตัดเงินหรือส่งข้อมูลออกภายนอก
+              </p>
+            </div>
+
+            <div class="purchase-controls">
+              <div class="price-display">
+                <span class="price-label">DEMO PRICE</span>
+                <strong id="selected-price">฿189,000</strong>
+              </div>
+
+              <button type="button" class="btn-magnetic btn-add-cart" id="btn-add-cart">
+                ADD TO DEMO CART
+              </button>
+            </div>
+          </div>
+
+          <p class="cart-feedback" id="cart-feedback" role="status" aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Slide-Out Minimalist Demo Cart Drawer -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="ตะกร้าสาธิต" aria-hidden="true">
+      <div class="cart-drawer-header">
+        <h2>DEMO CART</h2>
+        <button type="button" class="cart-close" id="cart-close" aria-label="ปิดตะกร้า">CLOSE</button>
+      </div>
+      <div class="cart-drawer-body" id="cart-items">
+        <p class="cart-empty">ยังไม่มีรายการในตะกร้าสาธิต</p>
+      </div>
+      <div class="cart-drawer-footer">
+        <div class="cart-total-row">
+          <span>SUBTOTAL (DEMO)</span>
+          <strong id="cart-subtotal">฿0</strong>
+        </div>
+        <button type="button" class="btn-clear-cart" id="btn-clear-cart">CLEAR CART</button>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <span>VOID</span>
+          <span class="brand-rule" aria-hidden="true"></span>
+          <span>V1 · 01-void Architecture</span>
+        </div>
+        <p class="footer-note">
+          Landing-page-Master · สเปกและราคาทั้งหมดเป็นข้อมูลจำลองเชิงแนวคิด
+        </p>
+      </div>
+    </footer>
+
+    <script src="src/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "wow-bike",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Vibe Coding landing page scaffold for WOW BIKE (`01-void` (VOID — Cinematic Luxury))",
+  "scripts": {
+    "preview": "python -m http.server 4173",
+    "audit": "python -m harness.cli audit-page --path ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

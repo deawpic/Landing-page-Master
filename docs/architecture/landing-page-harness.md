@@ -36,7 +36,9 @@ flowchart LR
     IDLE["<b>IDLE</b>"] --> DISCOVERY["<b>DISCOVERY</b><br/>strategist_agent"]
     DISCOVERY --> DESIGN["<b>DESIGN_SYSTEM</b><br/>design_architect_agent"]
     DESIGN --> BUILDING["<b>BUILDING</b><br/>builder_agent"]
-    BUILDING --> REVIEWING["<b>REVIEWING</b><br/>reviewer_agent"]
+    BUILDING["<b>BUILDING</b><br/>builder_agent (Incremental)"] --> VISUAL{"<b>VISUAL_SELF_AUDIT</b><br/>Browser 1440px &amp; 375px"}
+    VISUAL -- "Slop / Layout Defect" --> BUILDING
+    VISUAL -- "Visual Pass" --> REVIEWING["<b>REVIEWING</b><br/>reviewer_agent"]
     REVIEWING -- "changes_requested" --> BUILDING
     REVIEWING -- "approved" --> QA["<b>QA_VERIFICATION</b><br/>qa_agent"]
     QA -- "pop_task (verified)" --> DONE["<b>COMPLETED</b>"]
@@ -61,5 +63,6 @@ flowchart LR
 
 1. **Red Flag Interceptor (`harness/red_flag_interceptor.py`)**: Scans inputs and code for secret keys, XSS sinks (`dangerouslySetInnerHTML`, `innerHTML`, `document.write`, `eval`), destructive shell commands, and phishing/scam claims.
 2. **Grounding Oracle (`harness/grounding_oracle.py`)**: Extracts citations and ES module imports, flags undeclared npm packages against `package.json`, and blocks absolute conversion/sales guarantees.
-3. **Static Landing Page Auditor (`harness/landing_auditor.py`)**: Computes WCAG 2.2 luminance contrast ratios directly from hex colors, checks SEO metadata (`<html lang>`, `<title>`, `description`, `viewport`, `og:title`), checks `<img alt>` / landmarks / `prefers-reduced-motion`, scans for anti-slop placeholders, and explicitly lists unrun live browser/Lighthouse checks.
-4. **Tier-0 Dual-Layer Cache (`harness/cache.py`)**: Uses thread-safe `OrderedDict` LRU for L1 and SQLite WAL (`PRAGMA journal_mode = WAL`, `MMAP`, `zlib` level 6) for L2, initialized automatically on first run. Live latency probes are capped at `MAX_LATENCY_PROBE_REQUESTS = 3`.
+3. **Static Landing Page Auditor (`harness/landing_auditor.py`)**: Computes WCAG 2.2 luminance contrast ratios directly from hex colors, checks SEO metadata (`<html lang>`, `<title>`, `description`, `viewport`, `og:title`), checks `<img alt>` / landmarks / `prefers-reduced-motion`, scans for anti-slop placeholders, and explicitly flags that static checks do not replace the Mandatory Browser & Vision Visual Self-Audit Loop (Desktop `1440px` & Mobile `375px`).
+4. **Full-Context Archetype Injection (`harness/prompt_builder.py`)**: Injects complete raw markdown files from `prompts/awesome_frontend/` (including palette mix archetypes) without truncation, paired with section-by-section Vibe Round guides and prioritized visual skills (`cinematic-ui-ux`, `atelier-ui`, `design-taste-frontend`).
+5. **Tier-0 Dual-Layer Cache (`harness/cache.py`)**: Uses thread-safe `OrderedDict` LRU for L1 and SQLite WAL (`PRAGMA journal_mode = WAL`, `MMAP`, `zlib` level 6) for L2, initialized automatically on first run. Live latency probes are capped at `MAX_LATENCY_PROBE_REQUESTS = 3`.

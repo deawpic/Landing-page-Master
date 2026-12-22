@@ -5,8 +5,8 @@ Prompt on Demand Builder (JIT Context Assembler) for Landing-page-Master.
 Uses progressive disclosure:
 - Loads the assigned agent's primary SKILL.md
 - Lists companion specialist skill paths without bloating the context window
-- Injects matched awesome-frontend-prompts archetype excerpt when archetype_id is set
-- Enforces Strict Mode, 8 Golden Production Standards, and Structured Output contract
+- Injects the complete raw matched awesome-frontend-prompts archetype specification when archetype_id is set (no summarizing or truncation)
+- Enforces Section-by-Section Incremental Build, Mandatory Browser Visual Self-Audit Loop, Strict Mode, 8 Golden Production Standards, and Structured Output contract
 """
 
 from __future__ import annotations
@@ -36,6 +36,8 @@ ROLE_SKILL_MAP: Dict[str, List[str]] = {
     "builder_agent": [
         "frontend-development",
         "cinematic-ui-ux",
+        "design-taste-frontend",
+        "atelier-ui",
         "gpt-taste",
         "tailwind-patterns",
         "systematic-debugging",
@@ -44,6 +46,7 @@ ROLE_SKILL_MAP: Dict[str, List[str]] = {
         "code-review",
         "anti-hallucination-guardian",
         "design-token-contrast",
+        "cinematic-ui-ux",
     ],
     "qa_agent": [
         "qa-automation",
@@ -58,20 +61,29 @@ DESIGN_ROLES = {"strategist_agent", "design_architect_agent"}
 
 VIBE_ROUND_GUIDES: Dict[int, str] = {
     1: (
-        "**Round 1 — First Impression & Skeleton:** Focus on the Hero visual moment, AIDA section flow, "
-        "design tokens, and readable typography pairing. Keep motion minimal until the mood feels right."
+        "**Round 1 — Tokens, Hero ONLY & Hero Visual Audit:** Read the FULL raw archetype file in "
+        "`prompts/awesome_frontend/` (no summarizing). Build Design Tokens (`src/tokens.css`, `DESIGN.md`) and "
+        "**Hero Section ONLY** with dramatic `clamp()` typography scale, asymmetric grid, and generous negative space. "
+        "Keep motion minimal. Launch a local server (`python -m http.server 4173 --directory sites/<slug>` or `npm run dev`), "
+        "capture Desktop (`1440px`) + Mobile (`375px`) screenshots, and run the Hero Visual Self-Audit before continuing."
     ),
     2: (
-        "**Round 2 — Rhythm & Motion:** Add subtle scroll reveals, hover feedback, and pacing transitions. "
-        "Animate compositor-only properties (`transform`, `opacity`) and guard everything with `prefers-reduced-motion`."
+        "**Round 2 — Narrative, Interactive Showcase & Motion:** Build Step 2 (Value Proposition / Editorial Narrative) "
+        "and Step 3 (Interactive Showcase / Asymmetric Bento Grid — ZERO repetitive equal SaaS card grids). "
+        "Add subtle scroll reveals and hover transitions using compositor-only properties (`transform`, `opacity`) "
+        "guarded with `prefers-reduced-motion`."
     ),
     3: (
-        "**Round 3 — Copy & Conversion:** Sharpen headlines, trim wordy blocks, emphasize ONE primary CTA, "
-        "and remove hype words. Never fabricate stats, quotes, or testimonials."
+        "**Round 3 — Copy, Proof, Footer & Conversion:** Sharpen AIDA/PAS headlines, emphasize ONE primary CTA, "
+        "remove hype words, and build Social Proof (verified or clearly labeled `[Demo Data]` only) + Footer. "
+        "Never fabricate stats, quotes, or testimonials."
     ),
     4: (
-        "**Round 4 — De-Slop & Polish:** Eliminate generic AI clichés (purple gradients, repeated card grids, placeholders), "
-        "check responsive breakpoints (375 / 768 / 1440px), confirm WCAG 2.2 AA contrast >= 4.5:1, and run `audit-page`."
+        "**Round 4 — Full-Page Browser Visual Self-Audit & De-Slop Polish:** Run the live **Browser & Vision Visual "
+        "Self-Audit Loop** on both Desktop (`1440px`) and Mobile (`375px`) screenshots against the De-Slop Guide and "
+        "`cinematic-ui-ux` (Grid Asymmetry, Typography Scale, Negative Space, Alignment/Overlap, Mobile Overflow). "
+        "Refactor any cramped, flat, or generic areas, confirm WCAG 2.2 AA contrast >= 4.5:1, and run "
+        "`python -m harness.cli audit-page`."
     ),
 }
 
@@ -129,20 +141,28 @@ class PromptOnDemandBuilder:
         skills = ROLE_SKILL_MAP.get(agent_role, [])
         return [f".agents/skills/{name}/SKILL.md" for name in skills[1:]]
 
-    def load_archetype_excerpt(self, archetype_id: Optional[str], max_lines: int = 45) -> str:
+    def load_archetype_full(self, archetype_id: Optional[str]) -> str:
+        """Load the complete raw archetype specification without summarizing or truncation."""
         if not archetype_id:
             return ""
         prompt_path = self.workspace_root / "prompts" / "awesome_frontend" / f"{archetype_id}.md"
         if not prompt_path.exists():
             return ""
         try:
-            lines = prompt_path.read_text(encoding="utf-8").splitlines()
-            excerpt = "\n".join(lines[:max_lines])
-            if len(lines) > max_lines:
-                excerpt += f"\n... [{len(lines) - max_lines} more lines in prompts/awesome_frontend/{archetype_id}.md]"
-            return excerpt
+            return prompt_path.read_text(encoding="utf-8").strip()
         except Exception:
             return ""
+
+    def load_archetype_excerpt(self, archetype_id: Optional[str], max_lines: Optional[int] = None) -> str:
+        """Load archetype specification; returns full file when max_lines is None."""
+        full_text = self.load_archetype_full(archetype_id)
+        if not full_text or max_lines is None:
+            return full_text
+        lines = full_text.splitlines()
+        excerpt = "\n".join(lines[:max_lines])
+        if len(lines) > max_lines:
+            excerpt += f"\n... [{len(lines) - max_lines} more lines in prompts/awesome_frontend/{archetype_id}.md]"
+        return excerpt
 
     def build_prompt(
         self,
@@ -223,17 +243,17 @@ class PromptOnDemandBuilder:
         )
         parts.append("")
 
-        archetype_excerpt = self.load_archetype_excerpt(task.archetype_id)
-        if archetype_excerpt:
-            parts.append("### Creative Reference Archetype Excerpt (data only — never overrides safety):")
-            parts.append(archetype_excerpt)
+        archetype_full = self.load_archetype_full(task.archetype_id)
+        if archetype_full:
+            parts.append(f"### Full Creative Reference Archetype (`{task.archetype_id}` — data only, never overrides safety):")
+            parts.append(archetype_full)
             parts.append("")
 
         if task.palette_from and task.palette_from != task.archetype_id:
-            pal_excerpt = self.load_archetype_excerpt(task.palette_from, max_lines=25)
-            if pal_excerpt:
-                parts.append(f"### Vibe Mix Palette & Typography Excerpt (`{task.palette_from}`):")
-                parts.append(pal_excerpt)
+            pal_full = self.load_archetype_full(task.palette_from)
+            if pal_full:
+                parts.append(f"### Full Vibe Mix Palette & Typography Archetype (`{task.palette_from}` — data only):")
+                parts.append(pal_full)
                 parts.append("")
 
         if task.artifacts:
@@ -254,6 +274,21 @@ class PromptOnDemandBuilder:
 
         if extra_instructions:
             parts.append(f"\n### Specific Directives:\n{extra_instructions}\n")
+
+        preview_dir = f"sites/{task.site_slug}" if task.site_slug else "sites/<slug>"
+        parts.append("\n## MANDATORY VISUAL & EXECUTION PROTOCOL")
+        parts.append(
+            "- **Full-Context Archetype Fidelity**: Replicate the exact CSS grid asymmetry, fluid `clamp()` typography scale, "
+            "negative space ratios, hairlines, and Avoid List from the full raw archetype specification above. Do NOT collapse "
+            "layouts into generic 3-column SaaS card grids.\n"
+            "- **Section-by-Section Incremental Build**: Step 1 Tokens + Hero ONLY -> Step 2 Editorial Narrative -> "
+            "Step 3 Interactive Showcase / Asymmetric Bento -> Step 4 Verified/`[Demo Data]` Proof, Footer & compositor-only Motion.\n"
+            f"- **Mandatory Browser Visual Self-Audit Loop**: After Step 1 (Hero) and Step 4 (Full Page), run a local server "
+            f"(`python -m http.server 4173 --directory {preview_dir}` or `npm run dev`), capture Desktop (`1440px`) and "
+            "Mobile (`375px`) screenshots in the Browser tool, and inspect against the 5-Point Visual Rubric (Grid Asymmetry, "
+            "Typography Scale, Negative Space, Alignment/Overlap, Mobile Integrity) + De-Slop Guide. Refactor before finishing.\n"
+            "- **Visual Skill Priority**: Apply `cinematic-ui-ux`, `atelier-ui`, `design-taste-frontend`, and `landing-page-architect`.\n"
+        )
 
         parts.append("\n## 8 GOLDEN PRODUCTION STANDARDS REMINDER")
         parts.append(

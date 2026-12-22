@@ -1,0 +1,11 @@
+{
+  "name": "prism-velo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PRISM V1 — Futuristic Rainbow Aero Bicycle Landing Page with Diagonal Prism Lighting, Layered Display Typography, and Scroll-Driven Exploded View",
+  "scripts": {
+    "audit": "python -m harness.cli audit-page --path ."
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
